@@ -1,3 +1,4 @@
+---
 title: one mouth, two ears
 in: written-entries
 is: in love with her
