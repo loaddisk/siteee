@@ -32,9 +32,9 @@
             "icon": "🗞️",
             "description": "A fleshed out story, one you just might want to read."
         },
-        "concerts": {
-            "icon": "🎸",
-            "description": "Photos and description of the concerts I've been too!!"
+        "written entries": {
+            "icon": "📕",
+            "description": "Various entries from my journal"
         },
         "garden": {
             "icon": "🪴",
