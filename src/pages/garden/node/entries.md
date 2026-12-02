@@ -1,7 +1,7 @@
 ---
-title: Intension
+title: no destination
 in: written-entries
-is: intensional
+is: directionless
 ---
 
-![[A few journal entries.pdf]]
+![[IMG_0953.jpeg]]
