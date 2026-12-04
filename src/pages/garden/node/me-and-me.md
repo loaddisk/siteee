@@ -5,4 +5,4 @@ is: not my thoughts
 ---
 
 
-![IMG_1198.jpeg]
+![[IMG_1198.jpeg]]
