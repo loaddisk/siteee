@@ -4,4 +4,4 @@ in: written-entries
 is: at B
 ---
 
-![IMG_0945.jpeg]
+![[IMG_0945.jpeg]]
