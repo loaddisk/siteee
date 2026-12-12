@@ -48,7 +48,7 @@ Knowledge is useful, certainly, but it cannot do the work for you.
 
 This is something that brought me back to Yukio Mishima’s Sun and Steel, and his reflections on the relationship between intellectual and physical cultivation. I’ve always found the underlying idea interesting: that developing oneself intellectually need not come at the expense of developing oneself physically.
 
-[[IMG_1786.jpeg]]
+![[IMG_1786.jpeg]]
 
 I do want to make it clear, I don’t subscribe to every aspect of Mishima’s philosophy, but I do find something worthwhile in the idea that our understanding of the world should be accompanied by an active engagement with it.
 
