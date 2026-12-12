@@ -6,7 +6,7 @@ is: getting buff ;]
 description: on progress, failure and beginning again (and getting buff)
 ---
 
-So I turned to the gym a couple of months ago. 
+#So I turned to the gym a couple of months ago.#
 
 As many of you know, every year I make a bingo card of things I’d like to accomplish. I find it a really useful way of being deliberate and intentional about how I spend my time and of holding myself accountable to the things I say I want for myself.
 
@@ -30,7 +30,7 @@ I still think it was important, though.  One of the things I’ve had to learn i
 
 Sometimes you just have to pick things up again.
 
-##On Mind and body##
+#On Mind and body#
 
 Something I’ve been reflecting on recently is the relationship between the mind and the body, particularly as I’ve started paying more attention to both, as I believe they are interlinked.
 
@@ -60,7 +60,7 @@ I want to become stronger, improve my fitness and take better care of myself. I 
 
 I think there’s an important distinction between wanting to improve your circumstances and believing that your present circumstances make you unworthy of care. And it’s important to let that breathe and notice it.
 
-##Learning as I go##
+#Learning as I go#
 
 I returned to the gym a couple of months ago. I’m proud to say I now have a solid routine, a solid workout plan and at this point in time have lost 28 pounds, and even built a little muscle. 
 
@@ -82,7 +82,7 @@ It gives me something tangible to look back on, particularly on days when progre
 
 I’m also finding that having a little structure makes the whole process considerably less intimidating. I don’t have to turn up and wonder what I’m supposed to do for the next hour. I can simply follow the plan, make adjustments where necessary and gradually become more familiar with what works.
 
-##Beginning again##
+#Beginning again#
 
 And so a few months ago, I started again.
 
@@ -102,7 +102,7 @@ Ultimately, nobody else can make these decisions on my behalf. They can encourag
 
 And I suppose that’s where I find myself at the moment.
 
-##The moment##
+#The moment#
 
 I’ve spent much of this year challenging myself in ways that have very little to do with physical fitness. I’ve confronted things I’d previously avoided, questioned assumptions I’d held for years and tried to become a little more open to experiences I might once have talked myself out of.
 
