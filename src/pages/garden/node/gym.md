@@ -8,6 +8,8 @@ description: on progress, failure and beginning again (and getting buff)
 
 ## So I returned to the gym a couple of months ago. ##
 
+![[IMG_1788.jpeg]]
+
 As many of you know, every year I make a bingo card of things I’d like to accomplish. I find it a really useful way of being deliberate and intentional about how I spend my time and of holding myself accountable to the things I say I want for myself.
 
 Looking back, I’m rather proud of what I’ve managed to accomplish this year. I’ve experienced things I wouldn’t ordinarily have and have learned a great deal.
@@ -45,6 +47,8 @@ Physical training is very appealing in that respect. You can read all the books 
 Knowledge is useful, certainly, but it cannot do the work for you.
 
 This is something that brought me back to Yukio Mishima’s Sun and Steel, and his reflections on the relationship between intellectual and physical cultivation. I’ve always found the underlying idea interesting: that developing oneself intellectually need not come at the expense of developing oneself physically.
+
+[[IMG_1786.jpeg]]
 
 I do want to make it clear, I don’t subscribe to every aspect of Mishima’s philosophy, but I do find something worthwhile in the idea that our understanding of the world should be accompanied by an active engagement with it.
 
