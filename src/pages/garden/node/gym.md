@@ -6,7 +6,7 @@ is: getting buff ;]
 description: on progress, failure and beginning again (and getting buff)
 ---
 
-## So I turned to the gym a couple of months ago. ##
+## So I returned to the gym a couple of months ago. ##
 
 As many of you know, every year I make a bingo card of things I’d like to accomplish. I find it a really useful way of being deliberate and intentional about how I spend my time and of holding myself accountable to the things I say I want for myself.
 
