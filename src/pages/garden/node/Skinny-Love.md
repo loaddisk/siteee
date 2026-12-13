@@ -4,7 +4,7 @@ in: music
 ---
 
 <audio controls preload="metadata">
-  <source src="/assets/Skinny-Luv.m4a" type="audio/mp4">
+  <source src="/assets/Skinny_Luv.m4a" type="audio/mp4">
   Your browser does not support audio.
 </audio>
 
