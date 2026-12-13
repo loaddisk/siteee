@@ -44,9 +44,9 @@
             "icon": "📝",
             "description": "To be finished or to not be finished?"
         },
-        "thoughts": {
-            "icon": "📓",
-            "description": "Some thoughts I have about X, Y and Z"
+        "music": {
+            "icon": "🎹",
+            "description": "Some moosics"
         }
     }
 }
