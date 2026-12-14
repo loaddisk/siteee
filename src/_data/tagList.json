@@ -47,6 +47,10 @@
         "music": {
             "icon": "🎹",
             "description": "Some moosics"
+        },
+        "yearly-yap": {
+            "icon": "🎙️",
+            "description": "Unscripted voice recordings recorded yearly"
         }
     }
 }
