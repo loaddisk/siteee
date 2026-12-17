@@ -39,7 +39,7 @@
         "garden": {
             "icon": "🪴",
             "description": "A network of color and character, one node alone is nothing, but together beautiful."
-                    },
+        },
         "Drafts": {
             "icon": "📝",
             "description": "To be finished or to not be finished?"
@@ -47,11 +47,10 @@
         "music": {
             "icon": "🎹",
             "description": "Some of my music"
-                   },
+        },
         "yearly yap": {
             "icon": "🎙️",
             "description": "Unscripted voice recordings recorded yearly"
-       },
-        }
+        },
     }
 }
