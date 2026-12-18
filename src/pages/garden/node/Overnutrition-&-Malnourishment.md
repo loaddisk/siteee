@@ -3,6 +3,7 @@ title: over-nutrition and malnourishment
 date: 2026-06-23
 in: blog
 state: evergreen 
+description: On consumption, balance and why more or less isn't always better.
 is: waving
 ---
 
