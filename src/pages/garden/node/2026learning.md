@@ -43,6 +43,7 @@ But I also wanted to take a moment to reflect on some of the smaller things, the
 - When to let go of a thought rather than entertain it.
 - To find peace in not knowing.
 - Making more time for nature.
+- Meditation is brilliant.
 - To forgive myself for things I didn't know at the time.
 - To be, rather than constantly do
 - To live with intention.
