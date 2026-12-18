@@ -4,6 +4,7 @@ date: 2026-06-07
 in: blog
 state: evergreen 
 is: both stars and cancer cells
+description: the strange reality that creation and destruction can coexist
 ---
 
 ---
