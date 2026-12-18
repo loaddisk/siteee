@@ -33,7 +33,7 @@ In the years that followed, I’d occasionally return to meditation, but nothing
 
 I was thinking about breathing instead of simply breathing.
 
-That all changed for me when I stumbled across The Attentive Mind [https://youtube.com/@theattentivemind5992]
+That all changed for me when I stumbled across The Attentive Mind (youtube.com/@theattentivemind5992)
 
 ![[IMG_2040.png]]
 
