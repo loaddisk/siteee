@@ -3,6 +3,7 @@ title: The wake of yesterday
 date: 2026-09-27
 in: blog
 state: evergreen 
+description: why yesterday doesn't have to determine tomorrow
 is: not the wake
 ---
 You suffer, not from what has passed, but from your refusal to permit it to pass. Yesterday has departed, yet you summon it daily before the tribunal of your mind and there you accuse yourself anew. You recall your errors as though remembrance could undo them and revisit your wounds as though pain, by being endured twice, might be made less foolish the second time. Tell me, what madness is this, that a man should become the gaoler of himself, and furnish his prison with the very things from which he ought to have escaped?
