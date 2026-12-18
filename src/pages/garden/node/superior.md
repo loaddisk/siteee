@@ -4,7 +4,7 @@ date: 2026-09-20
 in: blog
 state: evergreen 
 is: not superior
-description: are we really superior?
+description: Are we really superior?
 ---
 
 We like to believe that we are exceptional. We call ourselves superior because we can think, as though thought were a rank granted to us above mosquitoes, ants, frogs, and the silent jellyfish. But what arrogance is this? We are not outside nature, nor are we exempt from its laws. We are nature, as surely as they are.
