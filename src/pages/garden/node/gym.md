@@ -3,7 +3,7 @@ title: I returned to the gym
 date: 2026-12-12
 in: blog 
 is: getting buff ;]
-description: on progress, failure and beginning again (and getting buff)
+description: On progress, failure and beginning again (and getting buff)
 ---
 
 ## So I returned to the gym a couple of months ago. ##
