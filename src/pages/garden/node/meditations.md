@@ -1,5 +1,5 @@
 ---
-title: Meditation
+title: Meditations
 date: 2026-12-18
 in: blog
 state: sunset 
