@@ -1,6 +1,4 @@
-
 ---
-layout: layouts/base.vto
 title: Images
 permalink: /images/index.html
 ---
@@ -11,47 +9,41 @@ permalink: /images/index.html
     <p>A collection of photographs and moments.</p>
   </header>
 
-  <div class="image-grid">
-    <button class="gallery-item"
-      data-caption="A quiet morning in the mountains."
-      data-image="/garden/node/assets/IMG_2049.webp">
-      <img src="/garden/node/assets/IMG_2049.webp"
-        alt="example" loading="lazy">
-    </button>
-
-    <button class="gallery-item"
-      data-caption="The last light of the day."
-      data-image="/garden/node/images/sunset.jpg">
-      <img src="/garden/node/images/sunset.jpg"
-        alt="Sunset" loading="lazy">
-    </button>
-
-    <button class="gallery-item"
-      data-caption="Architecture and geometry."
-      data-image="/garden/node/images/architecture.jpg">
-      <img src="/garden/node/images/architecture.jpg"
-        alt="Architecture" loading="lazy">
-    </button>
-
-    <button class="gallery-item"
-      data-caption="A walk through the forest."
-      data-image="/garden/node/images/forest.jpg">
-      <img src="/garden/node/images/forest.jpg"
-        alt="Forest" loading="lazy">
-    </button>
-  </div>
+  <div class="image-grid" id="image-grid"></div>
 </main>
 
-<div class="lightbox" id="lightbox" aria-hidden="true">
-  <button class="lightbox-close" aria-label="Close">&times;</button>
-  <button class="lightbox-prev" aria-label="Previous image">&#8592;</button>
+<div
+  class="lightbox"
+  id="lightbox"
+  aria-hidden="true"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Image viewer"
+>
+  <button
+    class="lightbox-close"
+    type="button"
+    aria-label="Close image"
+  >&times;</button>
+
+  <button
+    class="lightbox-prev"
+    type="button"
+    aria-label="Previous image"
+  >&#8592;</button>
 
   <figure>
     <img id="lightbox-image" src="" alt="">
     <figcaption id="lightbox-caption"></figcaption>
   </figure>
 
-  <button class="lightbox-next" aria-label="Next image">&#8594;</button>
+  <button
+    class="lightbox-next"
+    type="button"
+    aria-label="Next image"
+  >&#8594;</button>
+
+  <span class="lightbox-counter" id="lightbox-counter"></span>
 </div>
 
 <style>
@@ -65,16 +57,26 @@ permalink: /images/index.html
   margin-bottom: 30px;
 }
 
+.image-header h1 {
+  margin-bottom: 8px;
+}
+
+.image-header p {
+  opacity: .65;
+}
+
 .image-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
 }
 
 .gallery-item {
+  display: block;
+  width: 100%;
   padding: 0;
   border: 0;
-  background: none;
+  background: transparent;
   cursor: pointer;
   overflow: hidden;
 }
@@ -84,22 +86,28 @@ permalink: /images/index.html
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  transition: transform .25s ease;
+  transition: transform .25s ease, opacity .25s ease;
 }
 
 .gallery-item:hover img {
   transform: scale(1.035);
+  opacity: .85;
+}
+
+.gallery-item:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
 }
 
 .lightbox {
   display: none;
   position: fixed;
   inset: 0;
-  z-index: 9999;
-  background: rgba(0,0,0,.94);
+  z-index: 99999;
+  background: rgba(0, 0, 0, .94);
   align-items: center;
   justify-content: center;
-  padding: 50px 70px;
+  padding: 60px 80px;
 }
 
 .lightbox.active {
@@ -108,110 +116,212 @@ permalink: /images/index.html
 
 .lightbox figure {
   margin: 0;
-  max-width: 1000px;
+  max-width: 1100px;
   width: 100%;
   text-align: center;
 }
 
 .lightbox figure img {
+  display: block;
+  margin: 0 auto;
   max-width: 100%;
   max-height: 75vh;
+  width: auto;
+  height: auto;
   object-fit: contain;
 }
 
 .lightbox figcaption {
-  color: white;
+  color: #fff;
   margin-top: 18px;
   font-size: 15px;
+  line-height: 1.5;
 }
 
 .lightbox button {
   position: absolute;
   background: none;
-  border: 0;
+  border: none;
   color: white;
-  font-size: 32px;
   cursor: pointer;
+  font-size: 32px;
+  padding: 12px;
+}
+
+.lightbox button:hover {
+  opacity: .65;
 }
 
 .lightbox-close {
-  top: 20px;
-  right: 25px;
-}
-
-.lightbox-prev {
-  left: 20px;
-}
-
-.lightbox-next {
+  top: 15px;
   right: 20px;
 }
 
-@media (max-width: 650px) {
+.lightbox-prev {
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox-next {
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox-counter {
+  position: absolute;
+  bottom: 15px;
+  color: #aaa;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
   .image-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
   }
 
   .lightbox {
-    padding: 40px 35px;
+    padding: 50px 40px;
+  }
+
+  .lightbox figure img {
+    max-height: 70vh;
+  }
+
+  .lightbox-prev {
+    left: 0;
+  }
+
+  .lightbox-next {
+    right: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .image-grid {
+    grid-template-columns: 1fr;
   }
 }
 </style>
 
 <script>
-const items = [...document.querySelectorAll('.gallery-item')];
-const lightbox = document.getElementById('lightbox');
-const image = document.getElementById('lightbox-image');
-const caption = document.getElementById('lightbox-caption');
+(() => {
+  // Your image collection.
+  const images = [
+    {
+      src: "/garden/node/Assets/IMG_2049.webp",
+      alt: "IMG 2049",
+      caption: "A photograph from my garden."
+    }
+  ];
 
-let current = 0;
+  const grid = document.getElementById("image-grid");
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImage = document.getElementById("lightbox-image");
+  const lightboxCaption = document.getElementById("lightbox-caption");
+  const lightboxCounter = document.getElementById("lightbox-counter");
 
-function showImage(index) {
-  current = (index + items.length) % items.length;
+  const closeButton = lightbox.querySelector(".lightbox-close");
+  const previousButton = lightbox.querySelector(".lightbox-prev");
+  const nextButton = lightbox.querySelector(".lightbox-next");
 
-  const item = items[current];
-  image.src = item.dataset.image;
-  image.alt = item.querySelector('img').alt;
-  caption.textContent = item.dataset.caption;
-}
+  let current = 0;
+  let previousFocus = null;
 
-function openLightbox(index) {
-  showImage(index);
-  lightbox.classList.add('active');
-  lightbox.setAttribute('aria-hidden', 'false');
-  document.body.style.overflow = 'hidden';
-}
+  // Generate the gallery thumbnails.
+  images.forEach((item, index) => {
+    const button = document.createElement("button");
 
-function closeLightbox() {
-  lightbox.classList.remove('active');
-  lightbox.setAttribute('aria-hidden', 'true');
-  document.body.style.overflow = '';
-  image.src = '';
-}
+    button.type = "button";
+    button.className = "gallery-item";
+    button.setAttribute("aria-label", `View ${item.alt}`);
 
-items.forEach((item, index) => {
-  item.addEventListener('click', () => openLightbox(index));
-});
+    const img = document.createElement("img");
 
-document.querySelector('.lightbox-close')
-  .addEventListener('click', closeLightbox);
+    img.src = item.src;
+    img.alt = item.alt;
+    img.loading = "lazy";
+    img.decoding = "async";
 
-document.querySelector('.lightbox-prev')
-  .addEventListener('click', () => showImage(current - 1));
+    button.appendChild(img);
 
-document.querySelector('.lightbox-next')
-  .addEventListener('click', () => showImage(current + 1));
+    button.addEventListener("click", () => {
+      openImage(index);
+    });
 
-lightbox.addEventListener('click', event => {
-  if (event.target === lightbox) closeLightbox();
-});
+    grid.appendChild(button);
+  });
 
-document.addEventListener('keydown', event => {
-  if (!lightbox.classList.contains('active')) return;
+  function showImage(index) {
+    current = (index + images.length) % images.length;
 
-  if (event.key === 'Escape') closeLightbox();
-  if (event.key === 'ArrowRight') showImage(current + 1);
-  if (event.key === 'ArrowLeft') showImage(current - 1);
-});
+    const item = images[current];
+
+    lightboxImage.src = item.src;
+    lightboxImage.alt = item.alt;
+    lightboxCaption.textContent = item.caption;
+
+    lightboxCounter.textContent =
+      `${current + 1} / ${images.length}`;
+
+    previousButton.hidden = images.length < 2;
+    nextButton.hidden = images.length < 2;
+  }
+
+  function openImage(index) {
+    if (!images.length) return;
+
+    previousFocus = document.activeElement;
+
+    showImage(index);
+
+    lightbox.classList.add("active");
+    lightbox.setAttribute("aria-hidden", "false");
+
+    document.body.style.overflow = "hidden";
+
+    closeButton.focus();
+  }
+
+  function closeImage() {
+    lightbox.classList.remove("active");
+    lightbox.setAttribute("aria-hidden", "true");
+
+    document.body.style.overflow = "";
+
+    lightboxImage.src = "";
+
+    if (previousFocus) {
+      previousFocus.focus();
+    }
+  }
+
+  function previousImage() {
+    if (images.length > 1) showImage(current - 1);
+  }
+
+  function nextImage() {
+    if (images.length > 1) showImage(current + 1);
+  }
+
+  closeButton.addEventListener("click", closeImage);
+  previousButton.addEventListener("click", previousImage);
+  nextButton.addEventListener("click", nextImage);
+
+  lightbox.addEventListener("click", event => {
+    if (event.target === lightbox) {
+      closeImage();
+    }
+  });
+
+  document.addEventListener("keydown", event => {
+    if (!lightbox.classList.contains("active")) return;
+
+    if (event.key === "Escape") closeImage();
+    if (event.key === "ArrowRight") nextImage();
+    if (event.key === "ArrowLeft") previousImage();
+  });
+})();
 </script>
