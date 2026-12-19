@@ -1,0 +1,217 @@
+
+---
+layout: layouts/base.vto
+title: Images
+permalink: /images/index.html
+---
+
+<main class="image-archive">
+  <header class="image-header">
+    <h1>Images</h1>
+    <p>A collection of photographs and moments.</p>
+  </header>
+
+  <div class="image-grid">
+    <button class="gallery-item"
+      data-caption="A quiet morning in the mountains."
+      data-image="/garden/node/images/mountain.jpg">
+      <img src="/garden/node/images/mountain.jpg"
+        alt="Mountain landscape" loading="lazy">
+    </button>
+
+    <button class="gallery-item"
+      data-caption="The last light of the day."
+      data-image="/garden/node/images/sunset.jpg">
+      <img src="/garden/node/images/sunset.jpg"
+        alt="Sunset" loading="lazy">
+    </button>
+
+    <button class="gallery-item"
+      data-caption="Architecture and geometry."
+      data-image="/garden/node/images/architecture.jpg">
+      <img src="/garden/node/images/architecture.jpg"
+        alt="Architecture" loading="lazy">
+    </button>
+
+    <button class="gallery-item"
+      data-caption="A walk through the forest."
+      data-image="/garden/node/images/forest.jpg">
+      <img src="/garden/node/images/forest.jpg"
+        alt="Forest" loading="lazy">
+    </button>
+  </div>
+</main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" aria-label="Close">&times;</button>
+  <button class="lightbox-prev" aria-label="Previous image">&#8592;</button>
+
+  <figure>
+    <img id="lightbox-image" src="" alt="">
+    <figcaption id="lightbox-caption"></figcaption>
+  </figure>
+
+  <button class="lightbox-next" aria-label="Next image">&#8594;</button>
+</div>
+
+<style>
+.image-archive {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.image-header {
+  margin-bottom: 30px;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.gallery-item {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  transition: transform .25s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.035);
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0,0,0,.94);
+  align-items: center;
+  justify-content: center;
+  padding: 50px 70px;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox figure {
+  margin: 0;
+  max-width: 1000px;
+  width: 100%;
+  text-align: center;
+}
+
+.lightbox figure img {
+  max-width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+}
+
+.lightbox figcaption {
+  color: white;
+  margin-top: 18px;
+  font-size: 15px;
+}
+
+.lightbox button {
+  position: absolute;
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+.lightbox-close {
+  top: 20px;
+  right: 25px;
+}
+
+.lightbox-prev {
+  left: 20px;
+}
+
+.lightbox-next {
+  right: 20px;
+}
+
+@media (max-width: 650px) {
+  .image-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .lightbox {
+    padding: 40px 35px;
+  }
+}
+</style>
+
+<script>
+const items = [...document.querySelectorAll('.gallery-item')];
+const lightbox = document.getElementById('lightbox');
+const image = document.getElementById('lightbox-image');
+const caption = document.getElementById('lightbox-caption');
+
+let current = 0;
+
+function showImage(index) {
+  current = (index + items.length) % items.length;
+
+  const item = items[current];
+  image.src = item.dataset.image;
+  image.alt = item.querySelector('img').alt;
+  caption.textContent = item.dataset.caption;
+}
+
+function openLightbox(index) {
+  showImage(index);
+  lightbox.classList.add('active');
+  lightbox.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  lightbox.classList.remove('active');
+  lightbox.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  image.src = '';
+}
+
+items.forEach((item, index) => {
+  item.addEventListener('click', () => openLightbox(index));
+});
+
+document.querySelector('.lightbox-close')
+  .addEventListener('click', closeLightbox);
+
+document.querySelector('.lightbox-prev')
+  .addEventListener('click', () => showImage(current - 1));
+
+document.querySelector('.lightbox-next')
+  .addEventListener('click', () => showImage(current + 1));
+
+lightbox.addEventListener('click', event => {
+  if (event.target === lightbox) closeLightbox();
+});
+
+document.addEventListener('keydown', event => {
+  if (!lightbox.classList.contains('active')) return;
+
+  if (event.key === 'Escape') closeLightbox();
+  if (event.key === 'ArrowRight') showImage(current + 1);
+  if (event.key === 'ArrowLeft') showImage(current - 1);
+});
+</script>
