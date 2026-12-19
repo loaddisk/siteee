@@ -1,15 +1,18 @@
+
 ---
 title: Images
 permalink: /images/index.html
 ---
+A small snippet of my journeys on earth
 
 <main class="image-archive">
+
   <header class="image-header">
-    <h1>Images</h1>
     <p>A collection of photographs and moments.</p>
   </header>
 
   <div class="image-grid" id="image-grid"></div>
+
 </main>
 
 <div
@@ -20,28 +23,22 @@ permalink: /images/index.html
   aria-modal="true"
   aria-label="Image viewer"
 >
-  <button
-    class="lightbox-close"
-    type="button"
-    aria-label="Close image"
-  >&times;</button>
+  <button class="lightbox-close" type="button" aria-label="Close">
+    &times;
+  </button>
 
-  <button
-    class="lightbox-prev"
-    type="button"
-    aria-label="Previous image"
-  >&#8592;</button>
+  <button class="lightbox-prev" type="button" aria-label="Previous image">
+    &#8592;
+  </button>
 
   <figure>
     <img id="lightbox-image" src="" alt="">
     <figcaption id="lightbox-caption"></figcaption>
   </figure>
 
-  <button
-    class="lightbox-next"
-    type="button"
-    aria-label="Next image"
-  >&#8594;</button>
+  <button class="lightbox-next" type="button" aria-label="Next image">
+    &#8594;
+  </button>
 
   <span class="lightbox-counter" id="lightbox-counter"></span>
 </div>
@@ -50,15 +47,11 @@ permalink: /images/index.html
 .image-archive {
   max-width: 1100px;
   margin: 0 auto;
-  padding: 30px 20px;
+  padding: 20px;
 }
 
 .image-header {
   margin-bottom: 30px;
-}
-
-.image-header h1 {
-  margin-bottom: 8px;
 }
 
 .image-header p {
@@ -189,14 +182,6 @@ permalink: /images/index.html
   .lightbox figure img {
     max-height: 70vh;
   }
-
-  .lightbox-prev {
-    left: 0;
-  }
-
-  .lightbox-next {
-    right: 0;
-  }
 }
 
 @media (max-width: 380px) {
@@ -208,7 +193,6 @@ permalink: /images/index.html
 
 <script>
 (() => {
-  // Your image collection.
   const images = [
     {
       src: "/garden/node/Assets/IMG_2049.webp",
@@ -221,25 +205,23 @@ permalink: /images/index.html
   const lightbox = document.getElementById("lightbox");
   const lightboxImage = document.getElementById("lightbox-image");
   const lightboxCaption = document.getElementById("lightbox-caption");
-  const lightboxCounter = document.getElementById("lightbox-counter");
+  const counter = document.getElementById("lightbox-counter");
 
   const closeButton = lightbox.querySelector(".lightbox-close");
-  const previousButton = lightbox.querySelector(".lightbox-prev");
+  const prevButton = lightbox.querySelector(".lightbox-prev");
   const nextButton = lightbox.querySelector(".lightbox-next");
 
   let current = 0;
   let previousFocus = null;
 
-  // Generate the gallery thumbnails.
+  // Generate thumbnails.
   images.forEach((item, index) => {
     const button = document.createElement("button");
-
     button.type = "button";
     button.className = "gallery-item";
     button.setAttribute("aria-label", `View ${item.alt}`);
 
     const img = document.createElement("img");
-
     img.src = item.src;
     img.alt = item.alt;
     img.loading = "lazy";
@@ -247,9 +229,7 @@ permalink: /images/index.html
 
     button.appendChild(img);
 
-    button.addEventListener("click", () => {
-      openImage(index);
-    });
+    button.addEventListener("click", () => openImage(index));
 
     grid.appendChild(button);
   });
@@ -262,11 +242,9 @@ permalink: /images/index.html
     lightboxImage.src = item.src;
     lightboxImage.alt = item.alt;
     lightboxCaption.textContent = item.caption;
+    counter.textContent = `${current + 1} / ${images.length}`;
 
-    lightboxCounter.textContent =
-      `${current + 1} / ${images.length}`;
-
-    previousButton.hidden = images.length < 2;
+    prevButton.hidden = images.length < 2;
     nextButton.hidden = images.length < 2;
   }
 
@@ -290,38 +268,37 @@ permalink: /images/index.html
     lightbox.setAttribute("aria-hidden", "true");
 
     document.body.style.overflow = "";
-
     lightboxImage.src = "";
 
-    if (previousFocus) {
-      previousFocus.focus();
-    }
-  }
-
-  function previousImage() {
-    if (images.length > 1) showImage(current - 1);
-  }
-
-  function nextImage() {
-    if (images.length > 1) showImage(current + 1);
+    if (previousFocus) previousFocus.focus();
   }
 
   closeButton.addEventListener("click", closeImage);
-  previousButton.addEventListener("click", previousImage);
-  nextButton.addEventListener("click", nextImage);
+
+  prevButton.addEventListener("click", () => {
+    if (images.length > 1) showImage(current - 1);
+  });
+
+  nextButton.addEventListener("click", () => {
+    if (images.length > 1) showImage(current + 1);
+  });
 
   lightbox.addEventListener("click", event => {
-    if (event.target === lightbox) {
-      closeImage();
-    }
+    if (event.target === lightbox) closeImage();
   });
 
   document.addEventListener("keydown", event => {
     if (!lightbox.classList.contains("active")) return;
 
     if (event.key === "Escape") closeImage();
-    if (event.key === "ArrowRight") nextImage();
-    if (event.key === "ArrowLeft") previousImage();
+
+    if (event.key === "ArrowRight" && images.length > 1) {
+      showImage(current + 1);
+    }
+
+    if (event.key === "ArrowLeft" && images.length > 1) {
+      showImage(current - 1);
+    }
   });
 })();
 </script>
