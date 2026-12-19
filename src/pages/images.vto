@@ -1,46 +1,24 @@
 
----
-title: Images
-permalink: /images/index.html
----
-A small snippet of my journeys on earth
-
 <main class="image-archive">
 
-  <header class="image-header">
-    <p>A collection of photographs and moments.</p>
-  </header>
+  <p class="image-description">
+    A small snippet of my journeys on earth.
+  </p>
 
   <div class="image-grid" id="image-grid"></div>
 
 </main>
 
-<div
-  class="lightbox"
-  id="lightbox"
-  aria-hidden="true"
-  role="dialog"
-  aria-modal="true"
-  aria-label="Image viewer"
->
-  <button class="lightbox-close" type="button" aria-label="Close">
-    &times;
-  </button>
-
-  <button class="lightbox-prev" type="button" aria-label="Previous image">
-    &#8592;
-  </button>
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" aria-label="Close">&times;</button>
+  <button class="lightbox-prev" aria-label="Previous">&#8592;</button>
 
   <figure>
     <img id="lightbox-image" src="" alt="">
     <figcaption id="lightbox-caption"></figcaption>
   </figure>
 
-  <button class="lightbox-next" type="button" aria-label="Next image">
-    &#8594;
-  </button>
-
-  <span class="lightbox-counter" id="lightbox-counter"></span>
+  <button class="lightbox-next" aria-label="Next">&#8594;</button>
 </div>
 
 <style>
@@ -50,12 +28,10 @@ A small snippet of my journeys on earth
   padding: 20px;
 }
 
-.image-header {
-  margin-bottom: 30px;
-}
-
-.image-header p {
-  opacity: .65;
+.image-description {
+  text-align: center;
+  opacity: .7;
+  margin-bottom: 35px;
 }
 
 .image-grid {
@@ -65,8 +41,6 @@ A small snippet of my journeys on earth
 }
 
 .gallery-item {
-  display: block;
-  width: 100%;
   padding: 0;
   border: 0;
   background: transparent;
@@ -77,19 +51,13 @@ A small snippet of my journeys on earth
 .gallery-item img {
   display: block;
   width: 100%;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 1;
   object-fit: cover;
-  transition: transform .25s ease, opacity .25s ease;
+  transition: transform .25s ease;
 }
 
 .gallery-item:hover img {
-  transform: scale(1.035);
-  opacity: .85;
-}
-
-.gallery-item:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 4px;
+  transform: scale(1.04);
 }
 
 .lightbox {
@@ -97,10 +65,10 @@ A small snippet of my journeys on earth
   position: fixed;
   inset: 0;
   z-index: 99999;
-  background: rgba(0, 0, 0, .94);
+  background: rgba(0,0,0,.94);
   align-items: center;
   justify-content: center;
-  padding: 60px 80px;
+  padding: 50px;
 }
 
 .lightbox.active {
@@ -109,14 +77,12 @@ A small snippet of my journeys on earth
 
 .lightbox figure {
   margin: 0;
+  text-align: center;
   max-width: 1100px;
   width: 100%;
-  text-align: center;
 }
 
 .lightbox figure img {
-  display: block;
-  margin: 0 auto;
   max-width: 100%;
   max-height: 75vh;
   width: auto;
@@ -125,24 +91,18 @@ A small snippet of my journeys on earth
 }
 
 .lightbox figcaption {
-  color: #fff;
+  color: white;
   margin-top: 18px;
-  font-size: 15px;
-  line-height: 1.5;
 }
 
 .lightbox button {
   position: absolute;
+  color: white;
   background: none;
   border: none;
-  color: white;
-  cursor: pointer;
   font-size: 32px;
+  cursor: pointer;
   padding: 12px;
-}
-
-.lightbox button:hover {
-  opacity: .65;
 }
 
 .lightbox-close {
@@ -153,40 +113,20 @@ A small snippet of my journeys on earth
 .lightbox-prev {
   left: 15px;
   top: 50%;
-  transform: translateY(-50%);
 }
 
 .lightbox-next {
   right: 15px;
   top: 50%;
-  transform: translateY(-50%);
 }
 
-.lightbox-counter {
-  position: absolute;
-  bottom: 15px;
-  color: #aaa;
-  font-size: 12px;
-}
-
-@media (max-width: 700px) {
+@media(max-width:700px) {
   .image-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
   }
 
   .lightbox {
-    padding: 50px 40px;
-  }
-
-  .lightbox figure img {
-    max-height: 70vh;
-  }
-}
-
-@media (max-width: 380px) {
-  .image-grid {
-    grid-template-columns: 1fr;
+    padding: 35px;
   }
 }
 </style>
@@ -197,107 +137,91 @@ A small snippet of my journeys on earth
     {
       src: "/garden/node/Assets/IMG_2049.webp",
       alt: "IMG 2049",
-      caption: "A photograph from my garden."
+      caption: "A small snippet of my journeys on earth."
     }
   ];
 
   const grid = document.getElementById("image-grid");
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = document.getElementById("lightbox-image");
-  const lightboxCaption = document.getElementById("lightbox-caption");
-  const counter = document.getElementById("lightbox-counter");
-
-  const closeButton = lightbox.querySelector(".lightbox-close");
-  const prevButton = lightbox.querySelector(".lightbox-prev");
-  const nextButton = lightbox.querySelector(".lightbox-next");
+  const viewerImage = document.getElementById("lightbox-image");
+  const caption = document.getElementById("lightbox-caption");
 
   let current = 0;
-  let previousFocus = null;
 
-  // Generate thumbnails.
   images.forEach((item, index) => {
     const button = document.createElement("button");
-    button.type = "button";
     button.className = "gallery-item";
-    button.setAttribute("aria-label", `View ${item.alt}`);
+    button.type = "button";
 
     const img = document.createElement("img");
     img.src = item.src;
     img.alt = item.alt;
     img.loading = "lazy";
-    img.decoding = "async";
 
     button.appendChild(img);
-
-    button.addEventListener("click", () => openImage(index));
-
+    button.addEventListener("click", () => open(index));
     grid.appendChild(button);
   });
 
-  function showImage(index) {
-    current = (index + images.length) % images.length;
-
-    const item = images[current];
-
-    lightboxImage.src = item.src;
-    lightboxImage.alt = item.alt;
-    lightboxCaption.textContent = item.caption;
-    counter.textContent = `${current + 1} / ${images.length}`;
-
-    prevButton.hidden = images.length < 2;
-    nextButton.hidden = images.length < 2;
-  }
-
-  function openImage(index) {
-    if (!images.length) return;
-
-    previousFocus = document.activeElement;
-
-    showImage(index);
+  function open(index) {
+    current = index;
+    update();
 
     lightbox.classList.add("active");
     lightbox.setAttribute("aria-hidden", "false");
-
     document.body.style.overflow = "hidden";
-
-    closeButton.focus();
   }
 
-  function closeImage() {
+  function update() {
+    const item = images[current];
+
+    viewerImage.src = item.src;
+    viewerImage.alt = item.alt;
+    caption.textContent = item.caption;
+
+    lightbox.querySelector(".lightbox-prev").hidden = images.length < 2;
+    lightbox.querySelector(".lightbox-next").hidden = images.length < 2;
+  }
+
+  function close() {
     lightbox.classList.remove("active");
     lightbox.setAttribute("aria-hidden", "true");
-
     document.body.style.overflow = "";
-    lightboxImage.src = "";
-
-    if (previousFocus) previousFocus.focus();
+    viewerImage.src = "";
   }
 
-  closeButton.addEventListener("click", closeImage);
+  lightbox.querySelector(".lightbox-close")
+    .addEventListener("click", close);
 
-  prevButton.addEventListener("click", () => {
-    if (images.length > 1) showImage(current - 1);
-  });
+  lightbox.querySelector(".lightbox-prev")
+    .addEventListener("click", () => {
+      current = (current - 1 + images.length) % images.length;
+      update();
+    });
 
-  nextButton.addEventListener("click", () => {
-    if (images.length > 1) showImage(current + 1);
-  });
+  lightbox.querySelector(".lightbox-next")
+    .addEventListener("click", () => {
+      current = (current + 1) % images.length;
+      update();
+    });
 
   lightbox.addEventListener("click", event => {
-    if (event.target === lightbox) closeImage();
+    if (event.target === lightbox) close();
   });
 
   document.addEventListener("keydown", event => {
     if (!lightbox.classList.contains("active")) return;
 
-    if (event.key === "Escape") closeImage();
+    if (event.key === "Escape") close();
 
     if (event.key === "ArrowRight" && images.length > 1) {
-      showImage(current + 1);
+      current = (current + 1) % images.length;
+      update();
     }
 
     if (event.key === "ArrowLeft" && images.length > 1) {
-      showImage(current - 1);
+      current = (current - 1 + images.length) % images.length;
+      update();
     }
   });
 })();
