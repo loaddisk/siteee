@@ -129,7 +129,7 @@ markdownIt
 		try {
 			host = new URL(tokens[idx].attrGet("href"));
 		} catch {}
-		if (host?.hostname != "boehs.org")
+		if (host?.hostname != "richmondo.dev")
 			tokens[idx].attrPush([
 				"style",
 				`--url: url("https://v1.indieweb-avatar.11ty.dev/${encodeURIComponent(
