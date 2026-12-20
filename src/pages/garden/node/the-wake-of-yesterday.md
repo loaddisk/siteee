@@ -2,7 +2,7 @@
 title: The wake of yesterday
 date: 2026-09-27
 in: blog
-state: evergreen 
+state: sunset  
 description: Why yesterday doesn't have to determine tomorrow
 is: not the wake
 ---
