@@ -21,7 +21,7 @@ As I got older, a lot of hard work and effort helped me slowly get better. Even 
 
 Though in the fallout of it all, I ended up feeling profoundly unmoored. It felt as if the starter had yelled “go” years ago, leaving me frozen at the starting line - or constantly spinning out on a trail of Mario banana peels while everyone else sped ahead. The truth was, I still had so much to learn about simply existing in the world, and I still do. Trying to make sense of all the time and life I felt I had missed, that unfamiliar felt like another dragon at the time - it wasn’t, though in the dim light of uncertainty, its shadow certainly looked like one.
 
-I will be 22 in less than a week and I am proud to say that I have my first ever plant: Spike - the pineapple plant (named by my lovely partner). His existence speaks for itself.
+I will be 22 soon and I am proud to say that I have my first ever plant: Spike - the pineapple plant (named and gifted by my partner!). His existence speaks for itself.
 
 ![[IMG_2337.jpeg]]
  
