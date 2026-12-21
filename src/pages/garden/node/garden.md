@@ -1,10 +1,10 @@
 ---
 title: the dream of the garden (and spike).
-date: 2026-12-21
+date: 2026-12-22
 in: blog
 state: sunset 
 is: watering Spike 
-Description: A little pineapple plant, a lifelong dream and a reminder of how far I've come.
+description: A little pineapple plant, a lifelong dream and a reminder of how far I've come.
 ---
 
 Note: Though I can’t recall if I’ve touched on this dream of mine briefly in another entry, I would like to dedicate a space for it here. 
