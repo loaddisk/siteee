@@ -4,7 +4,7 @@ date: 2026-12-21
 in: blog
 state: sunset 
 is: thankful 
-Description: On communication, morality, understanding and allowing others the freedom to find their own way.
+description: On communication, morality, understanding and allowing others the freedom to find their own way.
 ---
 
 > A conversation I had with my father that I’ve decided would make a great blog post.
