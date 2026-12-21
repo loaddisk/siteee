@@ -1,5 +1,5 @@
 ---
-title: the dream of the garden (and spike).
+title: the dream of the garden (and spike)
 date: 2026-12-22
 in: blog
 state: sunset 
