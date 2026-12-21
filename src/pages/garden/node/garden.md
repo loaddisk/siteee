@@ -23,5 +23,5 @@ Though in the fallout of it all, I ended up feeling profoundly unmoored. It felt
 
 I will be 22 in less than a week and I am proud to say that I have my first ever plant: Spike - the pineapple plant (named by my lovely partner). His existence speaks for itself.
 
-![[IMG_2337]]
+![[IMG_2337.jpeg]]
  
