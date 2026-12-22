@@ -34,7 +34,7 @@
         },
         "written-entries": {
             "icon": "📕",
-            "description": "Various entries from my journal"
+            "description": "Various entries from my journal."
         },
         "garden": {
             "icon": "🪴",
@@ -46,11 +46,11 @@
         },
         "yearly-yap": {
             "icon": "🎙️",
-            "description": "Unscripted voice recordings, recorded yearly"
+            "description": "Unscripted voice recordings, recorded yearly."
          },
         "music": {
             "icon": "🎹",
-            "description": "Some of my music"
+            "description": "Some of my music!"
         }
     }
 }
