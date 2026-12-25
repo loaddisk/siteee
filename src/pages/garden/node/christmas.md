@@ -23,7 +23,7 @@ It’s currently the early hours of the morning as I’m writing this. All the p
 
 I’ll report back on the reactions!
 
-## Christmas traditions! ## 
+## Christmas Traditions #} 
 
 Our traditions have changed quite a bit over the past few years. My grandparents have passed, my parents have separated and things aren’t quite as they used to be. But we’ve always managed to keep Christmas feeling like Christmas, which I’m really grateful for.
 
@@ -62,7 +62,7 @@ Even so, they made sure I had a plate waiting for me in the microwave when I eve
 
 After their passing, mama has been hosting Christmas for the past couple of years, and it’s been amazing. My mama is a chef (the best chef, I may add - I’ve always said that if I were ever to have a last meal, it would be her cooking). Christmas dinner is no exception. She’s always put so much into it, and it’s something I really look forward to every year.
 
-<I will post a photo here, of ours today when we have it!!>
+> (I will post a photo here, of ours today when we have it!!)
 
 The whole day is spent together, and we very rarely disappear off to our rooms until late at night. I do keep tabs on my friends and girlfriend throughout the day, of course, but once I’m back in my room, it’s straight onto Discord to exchange our Christmases and play a few games before we all eventually fall asleep.
 
