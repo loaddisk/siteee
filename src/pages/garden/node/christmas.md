@@ -17,7 +17,7 @@ One of my favourite parts of Christmas has always been giving presents. I’ve a
 
 Unfortunately, I’m also absolutely terrible at keeping secrets, so there’s usually a fairly good chance people have already worked out what I’ve bought them (that’s if I haven’t accidentally let it slip). 
 
-I’ve been getting Christmas presents for my friends and family since I was 11, secretly saving up pocket money, scavenging for coins down the couch and even going as far to secretly sell my things on Facebook marketplace (my parents were not happy to find this one out at 13). I remember vividly walking to home bargains in the dark and cold, after a school night to get the few things that I could afford with my secretly stashed 20; all in coins, tucked away in my blazer pocket.
+I’ve been getting Christmas presents for my friends and family since I was 11, secretly saving up pocket money, scavenging for coins down the couch and even going as far to secretly sell my things on Facebook marketplace (my parents were not happy to find this one out at 13). I remember vividly walking to home bargains in the cold and darkness of a winter evening, to pick up whatever I could afford, with my secretly stashed 20; all in coins, tucked away in my blazer pocket.
 
 Having my first real job this year has made things a little different. I’ve been able to get everybody some extra-special presents, which I’m particularly excited about. My family have supported me through so much this year, giving me the time and space to grow and work towards the things I’ve wanted to do. Getting to give a little something back feels really nice.
 
@@ -31,13 +31,13 @@ Our traditions have changed quite a bit over the past few years. My grandparents
 
 As kids, we’d usually harass my parents at around 7 in the morning “YAAHHH WAKE UP SANTAS BEEN” and they’d always groggily ask for another hour, which I wasn’t too happy with, in all my excitement. That hour felt like years. Nowadays, we give them both more of a lie in haha. 
 
-We would always open presents first.
+Opening presents has always been the first major event of the day.
 
-For our household, Santa is very much still ‘real’, even now that my younger siblings are grown and we’re all in on the big secret. Old Saint Nick still gives us a visit and we all still get Santa sacks that magically appear overnight! I think the only difference now is that the carrots, cookies and milk look more like a couple of packs of mr porky and a monster :P
+In our household, Santa has remained very much a part of Christmas, even now that my younger siblings have grown up and we’re all familiar with the secret. Old Saint Nick still pays us a visit, and our Santa sacks continue to appear mysteriously overnight. The only real difference is that the traditional carrots, cookies and milk have gradually evolved into a couple of packets of Mr Porky and a Monster!
 
-We still thank Santa when opening gifts from the North Pole, usually with a slight pause and a smirk as we look over to my parents. We also have our main presents to each other, from both myself and my parents.
+We still make a point of thanking Santa when opening presents from the North Pole, usually accompanied by a knowing glance and a slight smirk towards our parents. Of course, we also exchange our own presents, which are always a lovely part of the morning.
 
->Sidenote: I am notoriously terrible at wrapping and it has become a yearly tradition to see how bad it is this year, they often look like:
+One longstanding tradition, perhaps less intentional than the others, is my rather questionable gift-wrapping ability. Every year, there’s a certain amount of anticipation surrounding just how badly wrapped the presents will be. It’s become something of a family tradition in its own right:
 
 ![[IMG_2543.jpeg]]
 
@@ -45,16 +45,19 @@ We then used to head over to my grandma and grandad’s house to spend the rest 
 
 I miss those days quite a lot.
 
-Since their passing, we’ve stayed at our family home but kept most of the routine the same. The people and surroundings have changed a little, but we still do the things we always did. This year, I’m fairly certain that thanks to my brother, JoJo will probably be playing on the TV this afternoon. 
+Since their passing, we’ve stayed at our family home but kept most of the routine the same. The people and surroundings have changed a little, but we still do the things we always did. 
 
-My girlfriend usually comes over the following day, as she spends Christmas Day with her side of the family (we’re still young hehe!). We have our own little traditions, too, usually involving making cookies together and watching a few Christmas films. I’m looking forward to that as well.
+This year, I’m fairly certain that, thanks to my brother, JoJo will be making an appearance on the television this afternoon.
+
+My girlfriend usually joins us the following day, as she spends Christmas Day with her own family. We’ve developed a few little traditions of our own, too, usually involving making cookies together and watching a selection of Christmas films. They’re relatively simple things, but they’re something I always look forward to.
 
 Speaking of food…
 
 ## Christmas dinner!!
 
 Grandma and grandad used to make the most amazing Christmas dinner. The pork crackling was absolutely ridiculous - the sort of thing that would make you cry tears of joy. For dessert, they’d make this enormous sundae with practically every topping you’d ever imagine. 
-We have those same sundae glasses now and I’m sure they’ll be filled with ice cream by the end of the night.
+
+We still have those same sundae glasses today, and I’m fairly certain they’ll be filled with ice cream again before the evening is over.
 
 I actually missed the last Christmas dinner they ever made because I was ill and ended up glued to the couch, sounding like a COD zombie.
 
@@ -66,9 +69,9 @@ After their passing, mama has been hosting Christmas for the past couple of year
 
 (I will post a photo here, of ours today when we have it!!)
 
-The whole day is spent together, and we very rarely disappear off to our rooms until late at night. I do keep tabs on my friends and girlfriend throughout the day, of course, but once I’m back in my room, it’s straight onto Discord to exchange our Christmases and play a few games before we all eventually fall asleep.
+We generally spend the entire day together, and we very rarely disappear off to our rooms until late at night. I do keep tabs on my friends and girlfriend throughout the day, of course, but once I’m back in my room, it’s straight onto Discord to exchange our Christmases and play a few games before we all eventually fall asleep.
 
-It’s become a nice little tradition of its own, and I quite like ending Christmas that way. After spending the day with family, it’s lovely to catch up with everybody else and hear how their day has gone too.
+It’s become a lovely little tradition in its own right. After spending the day with family, it’s nice to catch up with everyone else, hear about their celebrations and share a little more of the day before eventually calling it a night.
 
 ## A few closing thoughts
 
