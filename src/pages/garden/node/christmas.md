@@ -23,7 +23,7 @@ It’s currently the early hours of the morning as I’m writing this. All the p
 
 I’ll report back on the reactions!
 
-## Christmas Traditions #} 
+## Christmas Traditions ##
 
 Our traditions have changed quite a bit over the past few years. My grandparents have passed, my parents have separated and things aren’t quite as they used to be. But we’ve always managed to keep Christmas feeling like Christmas, which I’m really grateful for.
 
