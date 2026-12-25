@@ -35,7 +35,7 @@ For our household, Santa is very much still ‘real’, even now that my younger
 
 We still thank Santa when opening gifts from the North Pole, usually with a slight pause and a smirk as we look over to my parents. We also have our main presents to each other, from both myself and my parents.
 
-> Sidenote: I am notoriously terrible at wrapping and it has become a yearly tradition to see how bad it is this year, they often look like:
+>Sidenote: I am notoriously terrible at wrapping and it has become a yearly tradition to see how bad it is this year, they often look like:
 
 ![[IMG_2547.jpeg]]
 
@@ -78,6 +78,6 @@ Anyways, I’ll leave you to it. I’ve got presents to give and a Christmas din
 
 Happy holidays!!
 
-Much love :]
+Much love!
 
 ![[IMG_2499.jpeg]]
