@@ -69,6 +69,8 @@ After their passing, mama has been hosting Christmas for the past couple of year
 
 (I will post a photo here, of ours today when we have it!!)
 
+![[IMG_2618.png]]
+
 We generally spend the entire day together, and we very rarely disappear off to our rooms until late at night. I do keep tabs on my friends and girlfriend throughout the day, of course, but once I’m back in my room, it’s straight onto Discord to exchange our Christmases and play a few games before we all eventually fall asleep.
 
 It’s become a lovely little tradition in its own right. After spending the day with family, it’s nice to catch up with everyone else, hear about their celebrations and share a little more of the day before eventually calling it a night.
