@@ -1,4 +1,3 @@
-
 console.log("is anyone out there? 🔦");
 
 let prev = [],
@@ -7,8 +6,6 @@ let prev = [],
         .map((step: string) => {
             const frame: [number, string] = [
                 Number(step.substring(0, 1)),
-                // I think it's possible to remove the .replace and move it all into the .split
-                // but I'm too stupid and gave up
                 step
                     .substring(1)
                     .replace(/!(?<!$)/g, "!\n")
@@ -22,6 +19,7 @@ let prev = [],
                     )
                     .join("\n"),
             ];
+
             prev = frame[1].split("\n");
             return frame;
         })
@@ -34,19 +32,32 @@ let isanimating = false,
     flowerElm = document.getElementById("flower");
 
 // Hydrate via script to ensure it does not look wack for those without javascript
-flowerElm.innerHTML = flowers[flowers.length - 1][1];
+if (flowerElm) {
+    flowerElm.innerHTML = flowers[flowers.length - 1][1];
+}
 
 function doanimation(should_reverse: boolean) {
+    if (!flowerElm) return;
+
     let flower = JSON.parse(JSON.stringify(flowers));
     isanimating = true;
+
     if (should_reverse) {
         flower = flower.reverse();
         state = false;
-    } else state = true;
+    } else {
+        state = true;
+    }
+
     let int = setInterval(() => {
         flowerElm.innerHTML = flower[timeleft - 1][1];
-        if (flower[timeleft - 1][0] == 0) timeleft -= 1;
-        else flower[timeleft - 1][0] -= 1;
+
+        if (flower[timeleft - 1][0] == 0) {
+            timeleft -= 1;
+        } else {
+            flower[timeleft - 1][0] -= 1;
+        }
+
         if (timeleft == 0) {
             clearInterval(int);
             timeleft = flowers.length;
@@ -58,56 +69,94 @@ function doanimation(should_reverse: boolean) {
 
 function shit() {
     if (isanimating == true) return;
-    if (ishover == false && state == true) doanimation(true);
-    else if (ishover == true && state == false) doanimation(false);
+
+    if (ishover == false && state == true) {
+        doanimation(true);
+    } else if (ishover == true && state == false) {
+        doanimation(false);
+    }
 }
 
-flowerElm.onmouseover = () => {
-    ishover = true;
-    shit();
-};
-flowerElm.onmouseout = () => {
-    ishover = false;
-    shit();
-};
+if (flowerElm) {
+    flowerElm.onmouseover = () => {
+        ishover = true;
+        shit();
+    };
+
+    flowerElm.onmouseout = () => {
+        ishover = false;
+        shit();
+    };
+}
 
 const is = document.getElementById("is");
-if (is)
+
+if (is) {
     is.onclick = async (e) =>
         ((e.target as HTMLElement).textContent = await fetch("/api/is").then(
             (r) => r.text(),
         ));
+}
 
 // This SPA code is derived from flamethrower
 
 async function viewTransition(e, url: URL, from: URL) {
-    let res = new DOMParser().parseFromString(
-        await (await fetch(url + "?spa")).text(),
-        "text/html",
+    const response = await fetch(url + "?spa");
+    const html = await response.text();
+
+    let res = new DOMParser().parseFromString(html, "text/html");
+
+    document.body.setAttribute(
+        "style",
+        res.body.getAttribute("style") || "",
     );
-    document.body.setAttribute("style", res.body.getAttribute("style"));
+
     let main = document.querySelector("main");
-    main.innerHTML = res.querySelector("main").innerHTML;
-    document.querySelector("i").replaceWith(res.querySelector("i"));
+    let newMain = res.querySelector("main");
+
+    if (main && newMain) {
+        main.innerHTML = newMain.innerHTML;
+    }
+
+    const oldI = document.querySelector("i");
+    const newI = res.querySelector("i");
+
+    if (oldI && newI) {
+        oldI.replaceWith(newI);
+    }
+
     mergeHead(res);
-    document.querySelectorAll('.tree').forEach(item=>item.remove())
+
+    document.querySelectorAll(".tree").forEach((item) => item.remove());
+
+    // Notify page-specific scripts that new content has been inserted.
+    document.dispatchEvent(new Event("page:loaded"));
+
     if (
         window.enhanceArticle &&
-        url.pathname.startsWith('/node/') &&
-        from.pathname.startsWith('/node')
-    )
+        url.pathname.startsWith("/node/") &&
+        from.pathname.startsWith("/node")
+    ) {
         window.enhanceArticle();
+    }
 }
 
 async function run(e, url, isBack, from: URL) {
     e.preventDefault();
-    if (isBack)
+
+    if (isBack) {
         document.documentElement.classList.add("back-transition");
-    const transition = document.startViewTransition(() => viewTransition(e, url, from));
+    }
+
+    const transition = document.startViewTransition(() =>
+        viewTransition(e, url, from),
+    );
+
     try {
         await transition.finished;
     } finally {
         document.documentElement.classList.remove("back-transition");
+
         window.umami?.track((w) => {
             return {
                 ...w,
@@ -119,20 +168,23 @@ async function run(e, url, isBack, from: URL) {
 
 function mergeHead(nextDoc) {
     // Update head
-    // Head elements that changed on next document
     const getValidNodes = (doc) => Array.from(doc.head.querySelectorAll("*"));
+
     const oldNodes = getValidNodes(document);
     const nextNodes = getValidNodes(nextDoc);
+
     const { staleNodes, freshNodes } = partitionNodes(oldNodes, nextNodes);
+
     staleNodes.forEach((node) => node.remove());
+
     freshNodes.forEach((node) => {
-        // Per the spec, DOMParser scripts are not executable
-        // https://www.w3.org/TR/2011/WD-html5-20110405/scripting-1.html#script-processing-noscript
+        // DOMParser scripts are not executable.
         if (node.tagName == "SCRIPT") {
             node = document
                 .createRange()
                 .createContextualFragment(node.outerHTML);
         }
+
         document.head.appendChild(node);
     });
 }
@@ -140,34 +192,43 @@ function mergeHead(nextDoc) {
 function partitionNodes(oldNodes, nextNodes) {
     const staleNodes = [];
     const freshNodes = [];
+
     let oldMark = 0;
     let nextMark = 0;
+
     while (oldMark < oldNodes.length || nextMark < nextNodes.length) {
         const old = oldNodes[oldMark];
         const next = nextNodes[nextMark];
+
         if (old?.isEqualNode(next)) {
             oldMark++;
             nextMark++;
             continue;
         }
+
         const oldInFresh = old
             ? freshNodes.findIndex((node) => node.isEqualNode(old))
             : -1;
+
         if (oldInFresh !== -1) {
             freshNodes.splice(oldInFresh, 1);
             oldMark++;
             continue;
         }
+
         const nextInStale = next
             ? staleNodes.findIndex((node) => node.isEqualNode(next))
             : -1;
+
         if (nextInStale !== -1) {
             staleNodes.splice(nextInStale, 1);
             nextMark++;
             continue;
         }
+
         old && staleNodes.push(old);
         next && freshNodes.push(next);
+
         oldMark++;
         nextMark++;
     }
@@ -182,12 +243,14 @@ function isBackNavigation(navigateEvent) {
     ) {
         return false;
     }
+
     if (
         navigateEvent.destination.index !== -1 &&
         navigateEvent.destination.index < navigation.currentEntry.index
     ) {
         return true;
     }
+
     return false;
 }
 
@@ -195,18 +258,22 @@ if (document.startViewTransition) {
     navigation.addEventListener("navigate", (event) => {
         const toUrl = new URL(event.destination.url);
         const fromUrl = new URL(window.location.href);
+
         if (
             toUrl.pathname.match(/\.([^\./\?]+)($|\?)/) ||
             location.origin !== toUrl.origin ||
             location.pathname == toUrl.pathname ||
             event.info === "ignore"
-        )
+        ) {
             return;
+        }
 
         const isBack = isBackNavigation(event);
+
         event.intercept({
             async handler() {
                 await run(event, toUrl, isBack, fromUrl);
+
                 if (event.navigationType == "push") {
                     window.scrollTo({ top: 0, behavior: "smooth" });
                 }
