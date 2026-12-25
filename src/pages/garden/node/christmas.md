@@ -13,7 +13,9 @@ description: Christmas time, traditions and appreciation
 
 Christmas has always been my most favourite holiday of the year. There’s just something about it that I don’t think I’ll ever grow out of. It’s the time where for me, all my family are together and we get to spend quality time with each other. I’ve always loved it as it feels like a celebration of each other and the year as it closes. 
 
-One of my favourite parts of Christmas has always been giving presents. I’ve always been much more excited about giving presents than receiving them. I love getting my family and friends things, especially when I’ve found something that I know they’ll really like. Seeing everybody open their presents is probably my favourite part of the morning. Unfortunately, I’m also absolutely terrible at keeping secrets, so there’s usually a fairly good chance people have already worked out what I’ve bought them (that’s if I haven’t accidentally let it slip). 
+One of my favourite parts of Christmas has always been giving presents. I’ve always been much more excited about giving presents than receiving them. I love getting my family and friends things, especially when I’ve found something that I know they’ll really like.
+
+Unfortunately, I’m also absolutely terrible at keeping secrets, so there’s usually a fairly good chance people have already worked out what I’ve bought them (that’s if I haven’t accidentally let it slip). 
 
 I’ve been getting Christmas presents for my friends and family since I was 11, secretly saving up pocket money, scavenging for coins down the couch and even going as far to secretly sell my things on Facebook marketplace (my parents were not happy to find this one out at 13). I remember vividly walking to home bargains in the dark and cold, after a school night to get the few things that I could afford with my secretly stashed 20; all in coins, tucked away in my blazer pocket.
 
