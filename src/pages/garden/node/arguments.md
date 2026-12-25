@@ -15,11 +15,11 @@ In my opinion, a majority of arguments stem from an inability to accommodate a d
 
 Our worldview is a composite of our upbringing, our values, our insecurities and the moments that we choose to define us. Much of our foundational thinking is inherited long before we possess the perspective to scrutinise and question it. With time, familiarity blurs the line between authentic conviction and passive conditioning.
 
-Two people can experience the same situation and walk away with entirely different interpretations. And yet, mother necessarily has the complete picture:
+Two people can experience the same situation and walk away with entirely different interpretations. And yet, neither necessarily has the complete picture:
 
 ![[IMG_2157.jpeg]]
 
-This also lies at the root of our understanding of morality; what we consider is right or wrong. Man’s view of right and wrong is largely a product of our societies, our inherited histories and the values we choose to uphold. Beliefs that one era holds as sacred, another may challenge. It’s also learning there is black and white answer to anything.
+This also lies at the root of our understanding of morality; what we consider is right or wrong. Man’s view of right and wrong is largely a product of our societies, our inherited histories and the values we choose to uphold. Beliefs that one era holds as sacred, another may challenge. It’s also learning there is no black and white answer to anything.
 
 > Sidenote: I want to preface that this is not an argument that morality is arbitrary in any way, or that every belief merits the same respect; certain ideologies produce harm regardless of their context. However, there is value and humility in recognising how heavily our moral framework is influenced by the world we inhabit. Even the principles we hold as absolute truths warrant occasional examination.
 
