@@ -7,7 +7,7 @@ is: home
 description: Christmas time, traditions and appreciation
 ---
 
-Happy Holidays!!
+## Happy Holidays!!
 
 ![[IMG_2498.jpeg]]
 
@@ -37,7 +37,7 @@ We still thank Santa when opening gifts from the North Pole, usually with a slig
 
 >Sidenote: I am notoriously terrible at wrapping and it has become a yearly tradition to see how bad it is this year, they often look like:
 
-![[IMG_2547.jpeg]]
+![[IMG_2543.jpeg]]
 
 We then used to head over to my grandma and grandad’s house to spend the rest of Christmas with our extended family. We’d talk, play card games (which inevitably resulted in a few arguments with the older relatives) and open a few more little presents by the fireplace of their countryside home, which they’d built by hand.
 
