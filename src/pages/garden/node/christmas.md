@@ -1,11 +1,11 @@
 ---
 title: happy holidays!
-date: 2026-12-21
+date: 2026-12-25
 in: blog
 state: evergreen 
 is: home 
 description: Christmas time, traditions and appreciation
-—
+---
 
 ## Happy Holidays!! ##
 
