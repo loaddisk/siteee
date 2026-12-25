@@ -2,8 +2,8 @@
 title: happy holidays!
 date: 2026-12-25
 in: blog
-state: evergreen 
-is: home 
+state: evergreen
+is: home
 description: Christmas time, traditions and appreciation
 ---
 
@@ -23,7 +23,7 @@ It’s currently the early hours of the morning as I’m writing this. All the p
 
 I’ll report back on the reactions!
 
-## Christmas Traditions ##
+## Christmas Traditions
 
 Our traditions have changed quite a bit over the past few years. My grandparents have passed, my parents have separated and things aren’t quite as they used to be. But we’ve always managed to keep Christmas feeling like Christmas, which I’m really grateful for.
 
@@ -49,7 +49,7 @@ My girlfriend usually comes over the following day, as she spends Christmas Day 
 
 Speaking of food…
 
-## Christmas dinner!! ##
+## Christmas dinner!!
 
 Grandma and grandad used to make the most amazing Christmas dinner. The pork crackling was absolutely ridiculous - the sort of thing that would make you cry tears of joy. For dessert, they’d make this enormous sundae with practically every topping you’d ever imagine. 
 We have those same sundae glasses now and I’m sure they’ll be filled with ice cream by the end of the night.
@@ -68,7 +68,7 @@ The whole day is spent together, and we very rarely disappear off to our rooms u
 
 It’s become a nice little tradition of its own, and I quite like ending Christmas that way. After spending the day with family, it’s lovely to catch up with everybody else and hear how their day has gone too.
 
-## A few closing thoughts ##
+## A few closing thoughts
 
 I think that’s probably enough Christmas rambling from me for now. 
 
