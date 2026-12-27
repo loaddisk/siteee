@@ -1,6 +1,6 @@
 ---
 title: the scary g word.
-date: 2026-12-27
+date: 2026-12-26
 in: blog
 state: sunset 
 is: gay
