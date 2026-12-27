@@ -7,7 +7,6 @@ is: 1 in 10^2,685,000 
 description: somehow, we get to
 ---
 
-
 1 in 10^2,685,000.
 
 This is a 1 followed by 2,685,000 zeros.
