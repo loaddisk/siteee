@@ -9,7 +9,7 @@ description: Internalised heteronormativity and the BTS movie
 
 Gay.
 
-There, I said it. The big, scary word that, for one reason or another, people seem to have become increasingly uncomfortable with. Perhaps it’s the reputation it has acquired in recent years. Blue hair, septum piercings and being about as thick as a bag of rocks, if social media is anything to go by.
+There, I said it. The big, scary word that, for one reason or another, people seem to have become increasingly uncomfortable with. Perhaps it’s the reputation it has acquired in recent years. Blue hair, septum piercings and and an apparent aversion to basic intelligence, if social media is anything to go by.
 
 Yes, I am this scary big word.
 
