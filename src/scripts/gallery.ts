@@ -1,54 +1,51 @@
 
-console.log("GALLERY SCRIPT LOADED");
-
 const images = [
+
     { src: "/assets/IMG_2247.jpeg", alt: "IMG 2247", caption: "April 2025 - lost a bit of oxygen here haha" },
+
     { src: "/assets/fqs 2024-07-16 205819.831.jpeg", alt: "I", caption: "2024 - Greece" },
+
     { src: "/assets/fqs 2025-04-22 210841.639.jpeg", alt: "I", caption: "*insert aot reference*" },
+
     { src: "/assets/fqs 2025-04-19 152355.611.jpeg", alt: "I", caption: "rails" },
+
     { src: "/assets/IMG_9894.jpeg", alt: "omni", caption: "peaceful morning" },
+
     { src: "/assets/dblack 2025-10-11 223239.376.jpeg", alt: "pacman", caption: "omomom" },
+
     { src: "/assets/CE2BD262-A5EB-422A-99B8-0DA690520763.jpeg", alt: "mr.death", caption: "No touch" },
+
     { src: "/assets/IMG_6277.jpeg", alt: "mama", caption: "from mama :D" },
+
     { src: "/assets/fqs 2024-07-20 095751.184_Original.jpeg", alt: "greece", caption: "ruins" },
+
     { src: "/assets/IMG_7678.jpeg", alt: "Ollie2", caption: "01/08/2026 - Saturday Morning" },
+
     { src: "/assets/IMG_6343.jpeg", alt: "mama", caption: "guitar hero!!" },
+
     { src: "/assets/IMG_6620.jpeg", alt: "mama", caption: "Porter robinson" },
+
     { src: "/assets/IMG_6273.jpeg", alt: "winning", caption: "the craziest hand" },
+
     { src: "/assets/IMG_8081.png", alt: "spookyblack", caption: "2025 - Corbin / Spooky Black" },
+
     { src: "/assets/IMG_7743.jpeg", alt: "Halloween 2024", caption: "Pumpkin!" },
+
     { src: "/assets/fqs 2024-07-20 085114.756_Original.jpeg", alt: "Summer", caption: "Summer Memories" },
+
     { src: "/assets/IMG_2707.jpeg", alt: "Summer2", caption: "Summer Haze" },
+
 ];
 
 function initGallery() {
     const grid = document.getElementById("image-grid");
     const lightbox = document.getElementById("lightbox");
 
-    // Create or reuse the diagnostic message.
-    let debug = document.getElementById("gallery-debug");
+    // This page isn't the gallery page.
+    if (!grid || !lightbox) return;
 
-    if (!debug) {
-        debug = document.createElement("p");
-        debug.id = "gallery-debug";
-        debug.style.cssText =
-            "padding:10px;background:#ffe8a3;color:#222;font-size:14px;";
-        document.querySelector("main")?.prepend(debug);
-    }
-
-    debug.textContent =
-        `Gallery script ran. Grid: ${!!grid}. Lightbox: ${!!lightbox}.`;
-
-    if (!grid || !lightbox) {
-        console.warn("Gallery: grid or lightbox not found.");
-        return;
-    }
-
-    if (grid.dataset.galleryInitialized === "true") {
-        debug.textContent =
-            `Gallery already initialized. Thumbnails: ${grid.children.length}.`;
-        return;
-    }
+    // Prevent duplicate initialization.
+    if (grid.dataset.galleryInitialized === "true") return;
 
     const viewerImage = document.getElementById(
         "lightbox-image",
@@ -69,6 +66,7 @@ function initGallery() {
         ".lightbox-next",
     ) as HTMLButtonElement | null;
 
+    // Ensure all required elements exist before initialization.
     if (
         !viewerImage ||
         !viewerCaption ||
@@ -77,12 +75,9 @@ function initGallery() {
         !prevButton ||
         !nextButton
     ) {
-        debug.textContent = "Gallery found, but one or more lightbox elements are missing.";
         console.warn("Gallery: required lightbox elements are missing.");
         return;
     }
-
-    debug.textContent = "Gallery elements found. Initializing thumbnails...";
 
     grid.dataset.galleryInitialized = "true";
 
@@ -113,11 +108,6 @@ function initGallery() {
 
         grid.appendChild(button);
     });
-
-    debug.textContent =
-        `Success! ${grid.children.length} thumbnails created.`;
-
-    console.log(`Gallery initialized: ${grid.children.length} images.`);
 
     // DISPLAY IMAGE
 
