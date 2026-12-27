@@ -1,5 +1,235 @@
-Herein you’ll find my guestbook! Feel free to leave a trace of your passage by signing it.
 
-Travel safe and may your journey be kind
+<main class="guestbook-page">
 
-[Maintenance underway]
+  <style>
+    .guestbook-page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    .guestbook-intro {
+      text-align: center;
+      margin: 0 auto 36px;
+      max-width: 560px;
+    }
+
+    .guestbook-intro p {
+      line-height: 1.8;
+    }
+
+    .guestbook-note {
+      opacity: .65;
+      font-size: .85em;
+      margin-top: 20px;
+    }
+
+    .guestbook-form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 24px;
+      border: 1px solid currentColor;
+      border-radius: 8px;
+      opacity: .95;
+    }
+
+    .guestbook-form label {
+      display: block;
+      font-size: .9em;
+      margin-bottom: 7px;
+    }
+
+    .guestbook-form input,
+    .guestbook-form textarea {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 12px;
+      border: 1px solid currentColor;
+      border-radius: 4px;
+      background: transparent;
+      color: inherit;
+      font: inherit;
+    }
+
+    .guestbook-form textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .guestbook-form input:focus,
+    .guestbook-form textarea:focus {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+
+    .guestbook-submit {
+      padding: 12px 18px;
+      border: 1px solid currentColor;
+      border-radius: 4px;
+      background: transparent;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+      transition: opacity .2s ease;
+    }
+
+    .guestbook-submit:hover {
+      opacity: .65;
+    }
+
+    .guestbook-submit:disabled {
+      opacity: .45;
+      cursor: wait;
+    }
+
+    .guestbook-status {
+      min-height: 1.4em;
+      font-size: .9em;
+      text-align: center;
+      margin: 0;
+    }
+
+    .guestbook-entries {
+      margin-top: 55px;
+    }
+
+    .guestbook-entries h2 {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .guestbook-entry {
+      padding: 20px 0;
+      border-bottom: 1px solid currentColor;
+    }
+
+    .guestbook-entry:first-child {
+      border-top: 1px solid currentColor;
+    }
+
+    .guestbook-entry-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .guestbook-entry-name {
+      font-weight: 600;
+    }
+
+    .guestbook-entry-location,
+    .guestbook-entry-date {
+      opacity: .6;
+      font-size: .8em;
+    }
+
+    .guestbook-entry-message {
+      line-height: 1.7;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      margin: 0;
+    }
+
+    .guestbook-empty,
+    .guestbook-loading {
+      text-align: center;
+      opacity: .65;
+      padding: 25px 0;
+    }
+
+    @media (max-width: 500px) {
+      .guestbook-form {
+        padding: 18px;
+      }
+
+      .guestbook-entry-header {
+        flex-direction: column;
+        gap: 4px;
+      }
+    }
+  </style>
+
+  <section class="guestbook-intro">
+    <h1>Guestbook</h1>
+
+    <p>
+      Herein you'll find my guestbook!
+      Feel free to leave a trace of your passage by signing it.
+      Travel safe, and may your journey be kind.
+    </p>
+
+    <p class="guestbook-note">
+      A little corner of the internet for those passing through.
+    </p>
+  </section>
+
+  <form class="guestbook-form" id="guestbook-form">
+
+    <div>
+      <label for="guestbook-name">Your name</label>
+      <input
+        id="guestbook-name"
+        name="name"
+        type="text"
+        maxlength="40"
+        placeholder="What shall we call you?"
+        autocomplete="nickname"
+        required
+      >
+    </div>
+
+    <div>
+      <label for="guestbook-location">
+        Where are you writing from? (optional)
+      </label>
+      <input
+        id="guestbook-location"
+        name="location"
+        type="text"
+        maxlength="80"
+        placeholder="Somewhere in the world..."
+        autocomplete="country-name"
+      >
+    </div>
+
+    <div>
+      <label for="guestbook-message">Your message</label>
+      <textarea
+        id="guestbook-message"
+        name="message"
+        maxlength="1000"
+        placeholder="Leave a little note behind..."
+        required
+      ></textarea>
+    </div>
+
+    <button
+      class="guestbook-submit"
+      id="guestbook-submit"
+      type="submit"
+    >
+      Sign the guestbook
+    </button>
+
+    <p
+      class="guestbook-status"
+      id="guestbook-status"
+      role="status"
+      aria-live="polite"
+    ></p>
+
+  </form>
+
+  <section class="guestbook-entries">
+    <h2>Those who passed through</h2>
+
+    <div id="guestbook-list" aria-live="polite">
+      <p class="guestbook-loading">Opening the guestbook...</p>
+    </div>
+  </section>
+
+</main>
