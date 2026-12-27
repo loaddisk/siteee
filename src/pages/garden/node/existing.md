@@ -1,6 +1,6 @@
 ---
 title: Existence 
-date: 2026-12-21
+date: 2026-12-28
 in: blog
 state: sunset 
 is: 1 in 10^2,685,000 
