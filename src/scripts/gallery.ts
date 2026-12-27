@@ -1,3 +1,4 @@
+
 console.log("GALLERY SCRIPT LOADED");
 
 const images = [
@@ -97,7 +98,6 @@ function initGallery() {
 
     // Prevent duplicate initialization.
     if (grid.dataset.galleryInitialized === "true") return;
-    grid.dataset.galleryInitialized = "true";
 
     const viewerImage = document.getElementById(
         "lightbox-image",
@@ -118,6 +118,8 @@ function initGallery() {
         ".lightbox-next",
     ) as HTMLButtonElement | null;
 
+    // Don't mark the gallery as initialized unless every required
+    // element has been found.
     if (
         !viewerImage ||
         !viewerCaption ||
@@ -126,8 +128,12 @@ function initGallery() {
         !prevButton ||
         !nextButton
     ) {
+        console.warn("Gallery: required lightbox elements are missing.");
         return;
     }
+
+    // Mark as initialized only after all elements are available.
+    grid.dataset.galleryInitialized = "true";
 
     let current = 0;
     let previousFocus: HTMLElement | null = null;
@@ -156,6 +162,8 @@ function initGallery() {
 
         grid.appendChild(button);
     });
+
+    console.log(`Gallery initialized: ${images.length} images.`);
 
     // DISPLAY IMAGE
 
@@ -247,7 +255,8 @@ function initGallery() {
     });
 }
 
-// Initialize on the first normal page load.
+// INITIAL PAGE LOAD
+
 if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initGallery, {
         once: true,
@@ -256,10 +265,9 @@ if (document.readyState === "loading") {
     initGallery();
 }
 
-// Initialize again whenever SPA navigation inserts a new page.
-document.addEventListener("page:loaded", () => {
-    // In case the previous page was left with its lightbox open.
-    document.body.style.overflow = "";
+// SPA NAVIGATION
 
+document.addEventListener("page:loaded", () => {
+    document.body.style.overflow = "";
     initGallery();
 });
