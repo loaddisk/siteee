@@ -1,3 +1,4 @@
+
 interface GuestbookEntry {
     id: number;
     name: string;
@@ -7,6 +8,8 @@ interface GuestbookEntry {
 }
 
 function initGuestbook() {
+    console.log("GUESTBOOK SCRIPT INITIALISED");
+
     const form = document.getElementById(
         "guestbook-form",
     ) as HTMLFormElement | null;
@@ -17,14 +20,16 @@ function initGuestbook() {
         "guestbook-submit",
     ) as HTMLButtonElement | null;
 
-    // This isn't the guestbook page.
-    if (!form || !list || !status || !submitButton) return;
+    if (!form || !list || !status || !submitButton) {
+        console.log("Guestbook elements not found");
+        return;
+    }
+
+    console.log("Guestbook form found!");
 
     // Prevent duplicate event listeners.
     if (form.dataset.guestbookInitialized === "true") return;
     form.dataset.guestbookInitialized = "true";
-
-    // LOAD ENTRIES
 
     async function loadEntries() {
         list.textContent = "";
@@ -53,7 +58,6 @@ function initGuestbook() {
             }
 
             renderEntries(data.entries);
-
         } catch (error) {
             console.error("Guestbook loading error:", error);
 
@@ -67,8 +71,6 @@ function initGuestbook() {
             list.appendChild(errorMessage);
         }
     }
-
-    // DISPLAY ENTRIES
 
     function renderEntries(entries: GuestbookEntry[]) {
         list.textContent = "";
@@ -100,6 +102,7 @@ function initGuestbook() {
                 const location = document.createElement("span");
                 location.className = "guestbook-entry-location";
                 location.textContent = `from ${entry.location}`;
+
                 header.appendChild(location);
             }
 
@@ -129,21 +132,16 @@ function initGuestbook() {
         });
     }
 
-    // SUBMIT SIGNATURE
-
     form.addEventListener("submit", async (event) => {
         event.preventDefault();
+
+        console.log("Guestbook form submitted!");
 
         const formData = new FormData(form);
 
         const name = String(formData.get("name") || "").trim();
-        const location = String(
-            formData.get("location") || "",
-        ).trim();
-
-        const message = String(
-            formData.get("message") || "",
-        ).trim();
+        const location = String(formData.get("location") || "").trim();
+        const message = String(formData.get("message") || "").trim();
 
         if (!name || !message) {
             status.textContent = "Please enter your name and a message.";
@@ -185,14 +183,12 @@ function initGuestbook() {
                 "Your signature has been saved. Thank you for passing through!";
 
             await loadEntries();
-
         } catch (error) {
             console.error("Guestbook submission error:", error);
 
             status.textContent = error instanceof Error
                 ? error.message
                 : "Something went wrong. Please try again.";
-
         } finally {
             submitButton.disabled = false;
             submitButton.textContent = "Sign the guestbook";
@@ -202,8 +198,7 @@ function initGuestbook() {
     loadEntries();
 }
 
-// INITIAL PAGE LOAD
-
+// Initial page load.
 if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initGuestbook, {
         once: true,
@@ -212,6 +207,5 @@ if (document.readyState === "loading") {
     initGuestbook();
 }
 
-// SPA NAVIGATION
-
+// SPA navigation.
 document.addEventListener("page:loaded", initGuestbook);
