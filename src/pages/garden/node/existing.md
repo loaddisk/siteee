@@ -1,10 +1,10 @@
 ---
-title: Existence 
+title: existence
 date: 2026-12-28
 in: blog
-state: sunset 
-is: 1 in 10^2,685,000 
-description: somehow, we get to
+state: evergreen
+is: 1 in 10^2,685,000
+description: Somehow, we get to
 ---
 
 1 in 10^2,685,000.
