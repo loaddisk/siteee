@@ -13,7 +13,7 @@ This is a 1 followed by 2,685,000 zeros.
 
 This is what some estimates have suggested are the chances of us being here right now. The chances of us being who we are, where we are, experiencing the things we experience. The chances of us.
 
-A year or two ago, my partner and I were lying on the couch together when we stumbled upon a video showing a timelapse of the universe (https://youtu.be/uD4izuDMUQA?is=qGApG_1KgzKZxI-2). We both love space, so we settled in to watch it, expecting it to show the universe up until the present day.
+A year or two ago, my partner and I were lying on the couch together when we stumbled upon a video showing a timelapse of the universe (youtu.be/uD4izuDMUQA?is=qGApG_1KgzKZxI-2). We both love space, so we settled in to watch it, expecting it to show the universe up until the present day.
 
 That, it did.
 
@@ -29,7 +29,7 @@ Here we were, two people on a tiny rock, somewhere in an incomprehensibly vast u
 
 I think about that feeling quite often.
 
-Over our lifetime, people come and people go. Moments come and moments go. Seasons change and what we often naively mistake as permanent, become memories (I’ve also touched on this on: https://richmondo.dev/node/its-all-temporary).
+Over our lifetime, people come and people go. Moments come and moments go. Seasons change and what we often naively mistake as permanent, become memories (I’ve also touched on this on: richmondo.dev/node/its-all-temporary).
 
 I like to think about it like being around a campfire (others have come up with the term ‘campfire theory’). 
 
