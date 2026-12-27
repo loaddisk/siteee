@@ -10,116 +10,150 @@ tags:
 
 ![[IMG_0258.jpeg]]
 
-You’ve probably heard of the flea effect: a classic illustration of why animals (and people) stop trying to escape a bad situation (which may not be realised), even after the barrier holding them back is completely gone. In psychology, the closest parallel is learned helplessness.
+You may have heard of the flea effect. It’s an interesting example of how something can learn its own limitations, even when those limitations no longer exist.
 
-Fleas can easily leap a hundred times their own height. Place them in an open jar, and they spring straight to freedom. Place a lid upon that jar, and they will jump, strike the ‘ceiling’ and fall back down. After a few days, remove the lid and they still will not leap out. They have trained their own nature to stop below an invisible line, though nothing remains to stop them. 
+## I. The Flea Effect
 
-Worse still, if they breed inside that open jar, their young watch them jump only halfway up and imitate their restraint. Though the lid is long gone and the young have never struck a ceiling, they remain prisoners - bound entirely by the limits they learned from the crowd around them.
+Fleas can jump extraordinary heights relative to their size. Place one in an open jar and it’ll simply jump out. Put a lid on that jar, however, and things change. Each time it jumps, it hits the lid and falls back down. Eventually, it learns to jump only as high as the invisible ceiling.
 
-There is another experiment worth considering here: the Rat Park experiment, conducted by psychologist Bruce Alexander and his colleagues in the late 1970s.
+Now remove the lid.
+
+The flea still won’t jump out.
+
+Nothing is physically stopping it anymore, but it’s learned that there’s a limit to how high it can go.
+
+And I think people do this all the time.
+
+We adopt beliefs, habits, fears and ways of thinking from the people around us. Often, we’re learning how to see the world long before we’re old enough to question what we’re being taught.
+
+There’s another experiment I find interesting: Rat Park.
+
+## II. The Rat Park Experiment
 
 ![[IMG_0247.jpeg]]
 
-In the experiment, rats were given access to morphine-laced water. Some were kept in isolated cages, whilst others were placed in what became known as Rat Park: a spacious, enriched environment where they could interact, play and socialise with other rats. The researchers observed that the isolated rats tended to consume considerably more of the morphine solution than those living in the enriched environment.
+In the late 1970s, psychologist Bruce Alexander and his colleagues conducted an experiment involving rats and morphine-laced water.
 
-The findings challenged a rather simplistic understanding of addiction (especially for 1970s). Perhaps behaviour cannot always be understood by examining the individual alone; perhaps we must also examine the environment in which that individual exists.
+Some rats were kept in isolated cages, whilst others were placed in a much larger, enriched environment where they could socialise, play and interact with one another.
 
-Consider the implications. We are often quick to judge people by what they do, without considering the circumstances that may have helped shape them. We observe the addiction, the aggression, the insecurity, the resentment, and condemn the individual, rarely stopping to examine the conditions in which these behaviours have taken root.
+The isolated rats consumed considerably more of the morphine solution than those living in the enriched environment.
 
-We are quick to examine the person, but slow to examine the world that helped make them.
+It challenged the idea that addiction could be understood simply by looking at the individual. The environment mattered, too.
 
-And what, you may ask, has this to do with the ego?
+We’re often very quick to judge people by what they do, without considering what might have shaped them. Their insecurities, their anger, their habits, their fears. We look at the person and forget to look at the world that helped make them.
 
-I have spent much of this past year, and the one preceding it, discovering that I, too, have been living in a jar. The more uncomfortable discovery was that I had mistaken its walls for the boundaries of my own nature. 
+People make people.
 
-Every experience, every judgement, every expectation, every disappointment had contributed another grain to the creation of the glass. Some grains were built by my upbringing, others by the opinions of those around me and others learned reactions and actions. Eventually, the construction became so familiar that I ceased to recognise it as a construction at all.
+And this brings me to the ego.
+
+## People make people (the ego)
+
+Over the past couple of years, I’ve started to realise just how much of what I consider to be me is actually a collection of things I’ve picked up along the way.
+
+Things I’ve been taught. Things I’ve observed. Things I’ve experienced. Things I’ve decided to believe without ever really questioning why.
+
+I suppose I’ve spent a lot of my life living in a jar, without even realising there was a lid.
 
 ![[IMG_0161.jpeg]]
 (A close up of a grain of sand)
 
-I looked in the mirror and called the result myself.
+The uncomfortable part is that I’d mistaken the walls for the 'myself'.
 
-Doing things without reason and never asking the questions that hit the gear pedals: “Why?”, “Why do I?” “why did I?” and “why do I keep doing?”
+I started noticing this through the smallest things. The little reactions that happen almost automatically, before I’ve even had time to think about them.
 
-Until I started to.
+So I started asking myself a few questions.
 
-It was these very questions that started speaking to me, that started to keep me awake when I’d rather be asleep.
+Why do I think that?
+Why did that annoy me?
+Why did I react that way?
+And why do I keep doing it?
 
-Whatever my eyes saw is immediately seized upon by the ego, triggering an automatic reaction. I noticed I had these knee-jerk feelings driven entirely by old habit. It is a physical reflex, almost like flinching at a sudden noise. And I am not talking about any sort of grand tragedy (though it can apply) but I’ve noticed the mind reveals its chains in the smallest, most ridiculous trifles.
+An example:
 
-Here are a couple of examples: 
+One day, my sister said, “Everyone has pissed me off today.”
 
-I. I saw a guy wearing jeans at the gym, my immediate response was irritation. My mind had scarcely registered the sight before it had delivered its verdict: What an idiot.
+My immediate response?
 
-But upon what grounds?
+“What have I done?”
 
-His clothing had deprived me of nothing. His decision had neither injured me nor interfered with my affairs. And yet here I was: annoyed.
+I instantly became defensive, already preparing a list of reasons why I couldn’t possibly have been responsible.
 
-Why? Because I had established an unwritten rule: people should wear gym wear at the gym. Anyone who departed from this expectation was, in my estimation, deserving of judgement.
+Except she hadn’t even accused me of anything.
 
-Observe how readily the ego manufactures offences. It creates a law, forgets that it created the law, and then condemns others for failing to obey it.
+She’d made a general comment and I’d somehow managed to make it about myself.
 
-II. On another occasion, my sister remarked, “Everyone has pissed me off today.”
+Looking back, I found it quite funny. But it also made me realise how quickly the ego jumps to protect the version of ourselves we’ve created.
 
-Immediately, I became defensive.
+It doesn’t always want to understand. Sometimes it just wants to be right.
 
-“What have I done?” I asked, proceeding to assemble a list of reasons why I could not possibly have been responsible for her frustration.
+And I think that’s where a lot of our unnecessary frustration comes from. Not necessarily from what’s happening around us, but from the meaning we attach to it.
 
-I was preparing a defence against an accusation that had never been made.
+We see something, interpret it through everything we’ve previously learned, and react accordingly.
 
-Only afterwards did I recognise the absurdity. She had not necessarily been speaking about me at all. And even if she had, her feelings would not automatically constitute an indictment of my character.
+Most of the time, we don’t even realise we’re doing it.
 
-Yet the ego had heard a general statement and interpreted it as a personal attack. It did not first seek understanding; it sought protection. It would rather defend an imaginary accusation than patiently discover whether an accusation existed.
+But I’ve started to think there’s a difference between having a thought and agreeing with it.
 
-Such is the fragility of an identity that requires constant confirmation.
+We can’t always control the first feeling that comes along. Sometimes irritation, jealousy, insecurity or defensiveness appears before we’ve even had the chance to consider it.
 
-We suffer not only from what others say, but from the meanings we hastily attach to their words.
+But we don’t have to entertain it.
 
-But what governs these reactions?
+A thought can enter our mind without becoming a belief. A feeling can arise without dictating what we do next.
 
-I do not believe we can always prevent the first impression from entering the mind. An emotion may arise before reason has had the opportunity to intervene. We cannot command the wind to cease blowing, nor should we condemn ourselves merely because it has disturbed the water. Thoughts cannot be dictated to exist or not exist. 
+Just because something is our first reaction doesn’t mean it’s the reaction we have to keep.
 
-But we may decide whether to follow it.
-
-There is a distinction, often neglected, between experiencing an impression and consenting to it. The first may be involuntary; the second is where our responsibility begins.
-
-A thought may present itself, but it need not become our belief. An emotion may arise, but it need not become our conduct. We need not give every passing impression the authority of a command.
-
-The mind is much like a radio. We may not always choose the first sound that enters it, but we can choose which station we continue to listen to. There is no reason to remain tuned to static merely because it was the first thing we heard.
+And I think that’s something worth practising.
 
 ![[IMG_3353.gif]]
 
-Our habits have taught us certain equations. We have learned that two plus two must equal four, and that when a particular circumstance arises, a particular reaction must follow. But many of these equations are not laws of nature. They are merely familiar conclusions, repeated so often that we have stopped examining them.
+I’ve started to look at habits a little like walking through a field.
 
-And what has been learned may be unlearned.
+Imagine there’s a path you’ve walked a thousand times. It’s clear, familiar and easy to follow. You don’t even need to think about where you’re going.
 
-Imagine a path through a field of wheat. The first path is clear because it has been walked a thousand times. You need not think about where to place your feet; the route has become automatic.
+Now imagine deciding to take a different route - a chosen path.
 
-Now suppose you wish to walk elsewhere.
+The grass is long, the ground is unfamiliar and every step takes a little more effort. Naturally, you’ll find yourself wanting to return to the old path.
 
-The new path is difficult. The wheat is tall, the ground unfamiliar, and every step requires deliberate effort. You will occasionally turn back towards the old route, not because it is better, but because it is easier.
+Not because it’s necessarily the right one, but because it’s the one you know.
 
-This is precisely how habit maintains its authority.
+I think our minds work in much the same way.
 
-To establish a new way of thinking, one must continue along the unfamiliar path until it, too, becomes familiar. The old route will not disappear simply because we have recognised its existence. It must be abandoned through repeated acts of deliberate choice.
+We’ve spent years reinforcing certain ways of thinking and reacting. We can’t expect those habits to disappear just because we’ve suddenly become aware of them.
 
-And there will be failures.
+It takes practice. And patience.
 
-But why should we regard a failure as the final verdict? To stumble whilst learning a new path is no disgrace and no failure. Would you become angry with your legs because they tire on unfamiliar ground? Would you abandon the journey because the first steps were difficult?
+There will be times when we fall back into old habits, when we catch ourselves reacting in exactly the same way we’ve been trying not to.
 
-We must extend to the mind the same patience we would extend to the body. Discipline does not demand perfection; it demands persistence consistence.
+But that’s okay.
 
-The objective is not to become a person who never experiences irritation, insecurity, jealousy or defensiveness. This would be asking for a human to cease being human. 
-The objective is to become a person who can recognise these things without becoming their servant.
+The point isn’t to never feel irritated, jealous, insecure or defensive again. We’re human, and I don’t think that’s particularly realistic.
 
-For the greatest victory is not to command the world, nor to ensure that others behave according to our expectations, it is to cease being governed by every impression the world places before us, by every thought that comes to mind.
+It’s about recognising those feelings for what they are, rather than allowing them to dictate who we become.
 
-And perhaps this brings us back to the fleas.
+And perhaps that’s what I’ve found most interesting throughout all of this.
 
-We are creatures shaped by other creatures. We inherit their habits, their fears, their prejudices and their expectations. Before we are old enough to question the world, we have already begun imitating it. We learn what to admire, what to resent, what to represent what to fear and, most dangerously, what we believe ourselves capable of achieving.
+How much of our personality is actually ours?
 
-People make people.
+How much of what we dislike, what we admire, what we fear and what we believe has simply been handed down to us?
 
-But this is not permeant. 
+How many of our opinions are genuinely our own, and how many have we just never thought to question?
 
-People make people. The question is whether we shall remain copies of the people who made us or become the authors of what comes next?
+I don’t think we ever really finish figuring ourselves out. We’re constantly learning, changing and picking things up from the people and places around us.
+
+But perhaps the important part is learning to recognise which things we want to carry forward and which things we don’t.
+
+Because yes, people make people.
+
+We inherit things from our parents, our friends, our surroundings and the experiences we’ve had. We become little reflections of the people we’ve spent our lives around, often without even noticing.
+
+But that doesn’t mean we have to remain that way.
+
+We can question things. We can change our minds. We can unlearn things we’ve spent years believing.
+
+And maybe that’s what growing up really is.
+
+Not necessarily becoming someone entirely new, but slowly figuring out which parts of ourselves were ever really ours to begin with.
+
+The lid was never part of us.
+
+We just got so used to it being there that we stopped trying to jump.
