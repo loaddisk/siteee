@@ -1,3 +1,4 @@
+console.log("GALLERY SCRIPT LOADED");
 
 const images = [
     {
