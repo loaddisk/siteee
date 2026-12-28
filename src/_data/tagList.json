@@ -51,6 +51,10 @@
         "music": {
             "icon": "🎹",
             "description": "Some of my music!"
+                    },
+        "dev-notes": {
+            "icon": "🔧",
+            "description": "Bug Fixes and Updates"
         }
     }
 }
