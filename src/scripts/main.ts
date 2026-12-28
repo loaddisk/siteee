@@ -1,5 +1,6 @@
 import "./gallery";
 import "./guestbook";
+import "./moderation";
 
 console.log("is anyone out there? 🔦");
 
