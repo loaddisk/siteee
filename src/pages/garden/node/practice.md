@@ -1,4 +1,3 @@
-
 ---
 title: On Practice and appearances
 date: 2026-12-20
