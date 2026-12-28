@@ -7,11 +7,10 @@ is: not free
 description: Time, Physics and the Illusion of the Open Ending
 ---
 
-Free Will  (noun)
- /ˌfriː ˈwɪl/
+Free Will (noun)
  /ˌfriː ˈwɪl/
 Latin: liberum arbitrium
-	1	​the power to make your own decisions about what to do, without being controlled by God, fate or circumstances
+1	​the power to make your own decisions about what to do, without being controlled by God, fate or circumstances
 
 Defined by the dictionary as the power to make our own decisions without being controlled by God, fate, or circumstances (a concept the Romans called liberum arbitrium), free will is one of humanity’s oldest obsessions. We have been wrestling with various versions of whether we truly hold the reins of our lives for roughly 2,500 years, stretching back to classical antiquity, even though the exact modern framing arrived much later.
 
