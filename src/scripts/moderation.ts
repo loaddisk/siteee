@@ -1,4 +1,3 @@
-
 interface GuestbookEntry {
     id: number;
     name: string;
