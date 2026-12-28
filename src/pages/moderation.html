@@ -1,0 +1,174 @@
+
+<main class="moderation-page">
+
+  <style>
+    .moderation-page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    .moderation-intro {
+      text-align: center;
+      margin: 0 auto 36px;
+      max-width: 560px;
+    }
+
+    .moderation-intro p {
+      line-height: 1.8;
+    }
+
+    .moderation-note {
+      opacity: .65;
+      font-size: .85em;
+      margin-top: 12px;
+    }
+
+    .moderation-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .moderation-count {
+      opacity: .65;
+      font-size: .9em;
+    }
+
+    .moderation-button {
+      padding: 9px 14px;
+      border: 1px solid currentColor;
+      border-radius: 4px;
+      background: transparent;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+      transition: opacity .2s ease;
+    }
+
+    .moderation-button:hover {
+      opacity: .65;
+    }
+
+    .moderation-button:disabled {
+      opacity: .4;
+      cursor: wait;
+    }
+
+    .moderation-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .moderation-entry {
+      padding: 22px 0;
+      border-bottom: 1px solid currentColor;
+    }
+
+    .moderation-entry:first-child {
+      border-top: 1px solid currentColor;
+    }
+
+    .moderation-entry-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .moderation-entry-name {
+      font-weight: 600;
+    }
+
+    .moderation-entry-meta {
+      opacity: .6;
+      font-size: .8em;
+    }
+
+    .moderation-entry-message {
+      line-height: 1.7;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      margin: 0;
+    }
+
+    .moderation-empty,
+    .moderation-loading {
+      text-align: center;
+      opacity: .65;
+      padding: 30px 0;
+    }
+
+    .moderation-status {
+      min-height: 1.4em;
+      font-size: .9em;
+      text-align: center;
+      margin: 18px 0;
+    }
+
+    .moderation-delete {
+      opacity: .7;
+    }
+
+    @media (max-width: 500px) {
+      .moderation-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .moderation-actions {
+        flex-direction: column;
+      }
+
+      .moderation-actions button {
+        width: 100%;
+      }
+    }
+  </style>
+
+  <section class="moderation-intro">
+    <h1>Guestbook moderation</h1>
+
+    <p>
+      A little backstage corner for reviewing guestbook entries.
+    </p>
+
+    <p class="moderation-note">
+      Only pending entries appear here.
+    </p>
+  </section>
+
+  <div class="moderation-toolbar">
+    <span class="moderation-count" id="moderation-count">
+      Loading entries...
+    </span>
+
+    <button
+      class="moderation-button"
+      id="moderation-refresh"
+      type="button"
+    >
+      Refresh
+    </button>
+  </div>
+
+  <p
+    class="moderation-status"
+    id="moderation-status"
+    role="status"
+    aria-live="polite"
+  ></p>
+
+  <section id="moderation-list" aria-live="polite">
+    <p class="moderation-loading">
+      Fetching pending entries...
+    </p>
+  </section>
+
+</main>
