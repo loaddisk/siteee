@@ -1,6 +1,6 @@
 ---
 title: Free will
-date: 2026-12-29
+date: 2026-12-19
 in: blog
 state: sunset 
 is: not free
