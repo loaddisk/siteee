@@ -1,3 +1,4 @@
+
 ---
 title: On Practice and appearances
 date: 2026-12-20
@@ -23,7 +24,7 @@ Eventually, I began to recognise that something needed to change. But understand
 
 What I then came to understand with a lot of time and work, is that practice extends far beyond learning a skill. It is an exercise in patience, discipline, humility, kindness, vulnerability and honesty. It is learning to show up when the results aren’t immediately rewarding, to accept that progress is often difficult to measure and to resist the temptation to judge ourselves by the standards of someone further along, which in reality, is their own path that cannot be judged against.
 
-It is also about learning to be kind to ourselves without confusing kindness with complacency. This was a difficult lesson for me. I had to recognise just how cruel I could be to myself, and how rarely I stopped to question it. Every mistake or failure became a judgement of my character. My entire existence as a human being seemed to always be on trial. All it did was bring me down. 
+It is also about learning to be kind to ourselves without confusing kindness with complacency. This was a difficult lesson for me. I had to recognise just how cruel I could be to myself and how rarely I stopped to question it. Every mistake or failure became a judgement of my character. My entire existence as a human being seemed to always be on trial. All it did was bring me down. 
 
 Sidenote: There is an important distinction, too, between accountability and the prison we build for ourselves. We can acknowledge where we’ve gone wrong without making it a condemnation of who we are.
 
