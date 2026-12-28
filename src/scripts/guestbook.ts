@@ -1,3 +1,4 @@
+export {};
 
 interface GuestbookEntry {
     id: number;
