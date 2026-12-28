@@ -141,6 +141,21 @@
       padding: 25px 0;
     }
 
+    .guestbook-turnstile {
+      display: flex;
+      justify-content: center;
+      min-height: 65px;
+    }
+
+    .guestbook-honeypot {
+      position: absolute;
+      left: -10000px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
     @media (max-width: 500px) {
       .guestbook-form {
         padding: 18px;
@@ -207,6 +222,26 @@
       ></textarea>
     </div>
 
+    <!-- Honeypot: hidden from real visitors. -->
+    <div class="guestbook-honeypot" aria-hidden="true">
+      <label for="guestbook-website">
+        Leave this field empty
+      </label>
+      <input
+        id="guestbook-website"
+        name="website"
+        type="text"
+        tabindex="-1"
+        autocomplete="off"
+      >
+    </div>
+
+    <!-- Turnstile is rendered here by guestbook.ts. -->
+    <div
+      class="guestbook-turnstile"
+      id="guestbook-turnstile"
+    ></div>
+
     <button
       class="guestbook-submit"
       id="guestbook-submit"
@@ -222,13 +257,19 @@
       aria-live="polite"
     ></p>
 
+    <p class="guestbook-note">
+      Entries are reviewed before appearing in the guestbook.
+    </p>
+
   </form>
 
   <section class="guestbook-entries">
     <h2>Those who passed through</h2>
 
     <div id="guestbook-list" aria-live="polite">
-      <p class="guestbook-loading">Opening the guestbook...</p>
+      <p class="guestbook-loading">
+        Opening the guestbook...
+      </p>
     </div>
   </section>
 
