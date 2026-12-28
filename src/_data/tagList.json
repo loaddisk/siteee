@@ -1,60 +1,61 @@
 {
-    "state": {
-        "evergreen": {
-            "icon": "🌲",
-            "description": "Always growing, always green, and always calm, evergreen nodes are slowly updated over time.",
-            "color": "#068177"
-        },
-        "archived": {
-            "icon": "🗄️",
-            "description": "Once legendary, for one reason or another these nodes fell from fame. For historic reasons, I keep them around, but heed my advice and never take them at face value, even if your life depends on it!",
-            "showOnPost": true,
-            "color": "#ccc"
-        },
-        "unstable": {
-            "icon": "😖",
-            "description": "Updating at the speed of light, blink once and a word could be gone! These nodes are erratic, unstable, and dangerous, but that's why they are fun.",
-            "showOnPost": true,
-            "color": "#d9bd56"
-        },
-        "sunset": {
-            "icon": "🌄",
-            "description": "All good things must come to an end, but that's a good thing. The end of a day means the start of a new one. Sunset posts were once evergreens, but now they are ready to give life to new pages",
-            "color": "#FD5E53"
-        },
-        "seed": {
-            "icon": "🌱",
-            "description": "Still young, while seeds don't look like anything much, they have the power to grow into something beautiful if kindled and given room to flourish."
-        }
-    },
-    "in": {
-        "blog": {
-            "icon": "🗞️",
-            "description": "A fleshed out story, one you just might want to read."
-        },
-        "written-entries": {
-            "icon": "📕",
-            "description": "Various entries from my journal."
-        },
-        "garden": {
-            "icon": "🪴",
-            "description": "A network of color and character, one node alone is nothing, but together beautiful."
-        },
-        "drafts": {
-            "icon": "📝",
-            "description": "To be finished or to not be finished?"
-        },
-        "yearly-yap": {
-            "icon": "🎙️",
-            "description": "Unscripted voice recordings, recorded yearly."
-         },
-        "music": {
-            "icon": "🎹",
-            "description": "Some of my music!"
-                    },
-        "dev-notes": {
-            "icon": "🔧",
-            "description": "Bug Fixes and Updates"
-        }
-    }
+“state”: {
+“evergreen”: {
+“icon”: “🌲”,
+“description”: “Always growing, always green, and always calm. Evergreen nodes are reliable, established, and gradually refined over time.”,
+“color”: “#068177”
+},
+“archived”: {
+“icon”: “🗄️”,
+“description”: “Once legendary, these nodes have fallen from the spotlight. Preserved for historical reasons, they remain part of the garden, but should never be taken at face value.”,
+“showOnPost”: true,
+“color”: “#A3A3A3”
+},
+“unstable”: {
+“icon”: “😖”,
+“description”: “Changing at the speed of light. Blink once and a word might be gone! Erratic, unpredictable, and occasionally dangerous, these nodes are all part of the fun.”,
+“showOnPost”: true,
+“color”: “#D9BD56”
+},
+“sunset”: {
+“icon”: “🌄”,
+“description”: “All good things must come to an end, and that’s not necessarily a bad thing. Once evergreen, these nodes have reached the end of their journey, making room for new ideas to grow.”,
+“color”: “#FD5E53”
+},
+“seed”: {
+“icon”: “🌱”,
+“description”: “Still young and full of potential. Seeds may not look like much yet, but with a little care and room to flourish, they might grow into something beautiful.”,
+“color”: “#8BAE68”
+}
+},
+“in”: {
+“blog”: {
+“icon”: “🗞️”,
+“description”: “A fully fleshed-out story, carefully put together and well worth a read.”
+},
+“written-entries”: {
+“icon”: “📕”,
+“description”: “A collection of personal journal entries, thoughts, and reflections.”
+},
+“garden”: {
+“icon”: “🪴”,
+“description”: “A growing network of ideas, connections, and character. One node alone is just a node; together, they become something beautiful.”
+},
+“drafts”: {
+“icon”: “📝”,
+“description”: “Ideas in progress. To be finished, or not to be finished?”
+},
+“yearly-yap”: {
+“icon”: “🎙️”,
+“description”: “Unscripted voice recordings and yearly reflections, captured one year at a time.”
+},
+“music”: {
+“icon”: “🎹”,
+“description”: “Original music, experiments, and other sounds I’ve brought to life.”
+},
+“dev-notes”: {
+“icon”: “🔧”,
+“description”: “Development logs, bug fixes, technical notes, and updates.”
+}
+}
 }
