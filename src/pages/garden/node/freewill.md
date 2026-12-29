@@ -1,6 +1,6 @@
 ---
 title: Free will
-date: 2026-12-19
+date: 2026-12-28
 in: blog
 state: sunset 
 is: free in being not free
@@ -22,11 +22,11 @@ In early Greek tragedies like Oedipus Rex, fate was absolute, and attempting to 
 
 By the fourth century BCE, Aristotle laid the groundwork for moral responsibility in his Nicomachean Ethics without inventing a formal concept of free will, arguing simply that an action is voluntary if its cause originates inside a person's own desires and character rather than from external force or ignorance. Later Hellenistic schools split sharply over how physics interacted with this agency. Epicurus worried that strict physical determinism reduced human choices to falling dominoes, proposing that atoms occasionally "swerve" randomly to break the chain of cause and effect, whereas Stoics like Chrysippus argued that while everything is determined by fate, we remain responsible - much like a cylinder rolling down a hill is pushed by an external force, yet rolls because of its own round shape.
 
-As monotheistic religions rose between 200 and 1500 CE, the philosophical puzzle shifted toward theology: if an all-powerful, all-knowing God already knows everything you will ever do, how can you choose otherwise, and how is it fair to punish you for sin? Augustine of Hippo sharpened the Western concept of liberum arbitrium in the fourth and fifth centuries, arguing that humans were created with free will - explaining how evil entered the world without blaming God - though after the Fall, humanity required divine grace to choose the good. 
+As monotheistic religions rose between 200 and 1500 CE, the philosophical puzzle shifted toward theology: if an all-powerful, all-knowing God already knows everything you will ever do, how can you choose otherwise? and how is it fair to punish you for sin? Augustine of Hippo sharpened the Western concept of liberum arbitrium in the fourth and fifth centuries, arguing that humans were created with free will - explaining how evil entered the world without blaming God - though after the Fall, humanity required divine grace to choose the good. 
 
-Similar battles raged in medieval Islamic and Jewish thought, pitting Islamic Mu'tazilites, who insisted on human free will to preserve divine justice, against Ash'arites, who emphasized God’s absolute power over every event, while thinkers like Maimonides wrestled with the friction between divine omniscience and human obligation. 
+Similar battles raged in medieval Islamic and Jewish thought, pitting Islamic Mu'tazilites, who insisted on human free will to preserve divine justice, against Ash'arites, who emphasised God’s absolute power over every event, while thinkers like Maimonides wrestled with the friction between divine omniscience and human obligation. 
 
-In the thirteenth century, Thomas Aquinas synthesized Aristotle with Christian theology, proposing that human will naturally seeks the good under the guidance of reason, and that God’s foreknowledge exists outside of time rather than forcing human hands.
+In the thirteenth century, Thomas Aquinas synthesised Aristotle with Christian theology, proposing that human will naturally seeks the good under the guidance of reason and that God’s foreknowledge exists outside of time rather than forcing human hands.
 
 The Scientific Revolution and Enlightenment of the seventeenth and eighteenth centuries replaced ancient fate with causal determinism a the view of the universe as a giant clockwork machine governed by unbreakable mathematical laws. 
 
