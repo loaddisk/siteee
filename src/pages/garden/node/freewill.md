@@ -38,7 +38,7 @@ By the nineteenth and early twentieth centuries, philosophy turned both inward a
 
 Sigmund Freud and Karl Marx further eroded the idea of autonomous agency, with Freud tracing our choices to hidden subconscious urges and childhood repression, and Marx showing how human consciousness is shaped by economic and class structures. Even when quantum mechanics revealed in the 1920s that the subatomic world is probabilistic rather than a predictable clockwork machine, critics quickly noted that subatomic randomness does not equate to conscious human control. 
 
-By the late twentieth century, the debate moved from philosophical armchairs into brain scanners. In 1983, Benjamin Libet famously recorded a spike in brain activity - the "readiness potential" - roughly 350 milliseconds before participants reported feeling the conscious urge to flick their wrists. While contemporary thinkers remain divided, with neuroscientists like Robert Sapolsky arguing against free will and philosophers like Daniel Dennett defending an evolved, practical agency rooted in long-term planning—the neurological evidence continues to challenge our intuition of conscious control.
+By the late twentieth century, the debate moved from philosophical armchairs into brain scanners. In 1983, Benjamin Libet famously recorded a spike in brain activity - the "readiness potential" - roughly 350 milliseconds before participants reported feeling the conscious urge to flick their wrists. While contemporary thinkers remain divided, with neuroscientists like Robert Sapolsky arguing against free will and philosophers like Daniel Dennett defending an evolved, practical agency rooted in long-term planning - the neurological evidence continues to challenge our intuition of conscious control.
 
 ## The Debate 
 
@@ -72,7 +72,7 @@ Time. Had. Dilated. 
 
 Even if philosophers who favor Presentism or the Growing Block Theory argue that Einstein only proved what observers can measure using light signals and that an open future might still exist, we still slam straight into Laplacian determinism: if you rewound the universe to frame one and let it run again, every single atom and electrical impulse in your brain would follow the exact same physical laws and make the exact same choices.
 
-Think about hitting the reset button on an old Nintendo Entertainment System (hopefully this is still understood). When you power up Super Mario Bros., the game loads and you’re at 1-1. If you were to hit reset and suddenly find the blocks rearranged and the Goombas and Koopas standing in weird, entirely new locations, you would assume the system was broken - because a deterministic system running the same code from the same starting conditions produces the exact same outcome every single time. This is the case for Laplacian determinism.
+Think about hitting the reset button on an old Nintendo Entertainment System (hopefully this is still understood). When you load up Super Mario Bros., after blowing into the cartridge a few times, the game loads and you’re at 1-1. If you were to hit reset and suddenly find the blocks rearranged and the Goombas and Koopas standing in weird, entirely new locations, you would assume the system was broken - because a deterministic system running the same code from the same starting conditions produces the exact same outcome every single time. This is the case for Laplacian determinism.
 
 ## II. Environment 
 
