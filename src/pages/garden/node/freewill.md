@@ -56,7 +56,7 @@ Here, I would like to introduce the block universe theory.
 
 According to the block universe theory, known in philosophy as eternalism, time does not flow at all; instead, past, present and future coexist permanently within a single, unchanging four-dimensional structure composed of three spatial dimensions and one temporal dimension. The strongest scientific support for this static model comes from Albert Einstein’s theories of relativity. Before Einstein, everyone assumed time was a universal metronome ticking at the exact same beat for every atom in the cosmos.
 
-![[Resized.gif]]
+![[222.gif]]
 
 Einstein showed that space and time aren’t separate things at all - they are woven together into a four-dimensional fabric called **spacetime**, proving that simultaneity is relative and that motion and gravity physically stretch or shrink time.
 
