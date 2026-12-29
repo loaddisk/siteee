@@ -3,7 +3,7 @@ title: Free will
 date: 2026-12-19
 in: blog
 state: sunset 
-is: not free
+is: free in being not free
 description: Time, Physics and the Illusion of the Open Ending
 ---
 
@@ -111,4 +111,6 @@ This is where we have to examine both the ego and the person behind it, recognis
 Too often, the ego is misdefined as a villain to be conquered, yet trying to destroy the ego is neither possible, feasible, nor healthy; it is simply the psychological lens through which we experience being an individual. The real work isn't killing the ego - it is understanding it, seeing it clearly for what it is, and realising that the "driver" we think is steering the ship is really just another passenger watching the scenery go by.
 
 If any genuine freedom remains available to us, it does not lie in rewriting the script. The only thing I truly have the freedom to do is be present - choosing to pay attention to the frame we are currently inhabiting. Accepting that we don't have ultimate free will does not mean we should surrender to apathy, abandon responsibility or stop trying to grow. Even if a film's ending is already printed on the reel, you still have to sit in the cinema and watch it unfold and how deeply you experience every scene still matters.
+
+In this, I have found freedom.
 
