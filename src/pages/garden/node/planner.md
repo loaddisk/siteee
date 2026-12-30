@@ -33,10 +33,10 @@ I feel genuinely proud of what I have managed to achieve this year, but even mor
 
 2. A notebook for the book of blank II, (which I’m sure will ruin more bedsheets). I’ve also got it blank this time around instead of lined, so I can give my words and scribbles a little more freedom than behind bars!
 
-3. 3	A yearly planner: a Hobonichi Techno - just so I can also physically plan my days out and not miss or forget commitments (I do have a pikmim cal near beside my bed too for this) and it’s also in the most beautiful cover, too:
+3. 3	A yearly planner: a Hobonichi Techno - just so I can also physically plan my days out and not miss or forget commitments (I do have a pikmim calendar beside my bed too for this) and it’s also in the most beautiful cover, too:
 
 ![[Book.png]]
 
-There’s a slight irony in typing out a whole blog post on a laptop just to explain why I prefer pen and paper. Still, if publishing here is how I share the finished thoughts, my notebooks are where those thoughts are allowed to be born in the first place. 2026 taught me how to slow down and notice my life, now I just have to keep the ink off the duvet in 2027 :P
+I know there's a slight irony in typing out a whole blog post on a laptop just to explain why I prefer pen and paper. Still, if publishing here is how I share the finished thoughts, my notebooks are where those thoughts are allowed to be born in the first place. 2026 taught me how to slow down and notice my life, now I just have to keep the ink off the duvet in 2027 :P
 
 Physical entries can be found on: https://richmondo.dev/in/written-entries
