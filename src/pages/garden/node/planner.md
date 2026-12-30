@@ -9,7 +9,7 @@ description: my love of planners and the importance of writing
 
 Ever since last year, I have had an adoration for planners and notebooks. As much as I love sitting and writing up these blogs with a cup of coffee, my own medium is by far the best. 
 
-Writing on a screen has, in some ways, become synonymous with publishing. Words are arranged, sentences considered and thoughts made presentable. They are expected to be coherent, structured and, ultimately, ready to be seen. Perhaps this is because so much of my working life now revolves around the written word. Whereas, a pen and paper offer something quite different. It’s allowed to be unfiltered, imperfect and entirely mine.
+Writing on a screen has, in some ways, become synonymous with publishing. Words are arranged, sentences considered and thoughts made presentable - even if this is my personal blog. Subconsciously I also think this is because so much of my working life also revolves around the written word. Whereas, a pen and paper offer something quite different. It just feels like it's allowed to be unfiltered, imperfect and entirely mine.
 
 What began as a handful of spare sheets of lined paper and post-it notes gradually became a notebook I picked up during a grocery trip. In time, it acquired a name: the “book of ___”. A fitting name, I thought, for something that could not quite be defined. It was not a diary, nor a journal, nor a place reserved for any particular subject. It simply was.
 
