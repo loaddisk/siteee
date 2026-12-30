@@ -15,6 +15,8 @@ What began as a handful of spare sheets of lined paper and post-it notes gradual
 
 By far, this cheap Tesco notebook became one of the most important purchases of my life. Full of thoughts and realisations, it holds my world, in that moment, in place and is highly rewarding. It brought these realisations to life and gave them a voice when my own lips didn’t know how to utter the words. And when I didn’t know how to be present, it brought me here, and when I didn’t know what to do, this one smudged ink pen of mine guided me. It was to give a thought a place to exist before beginning to understand it. And the page in return and, in this respect, asks very little of us. It does not interrupt, judge or demand an immediate conclusion. It just is.
 
+![[IMG_2823.png]]
+
 The notebook travelled almost everywhere with me and I used it so frequently that I managed to ruin several bedsheets by falling asleep with an ink pen in hand. Three new bedsheets later, one might have expected me to have learnt my lesson. Apparently not.
 
 There is truly such a freedom in it and I adore it so much. When paired with Daylio and the bingo, I knew I was onto something huge - I had found resources that worked for me and were tailored to me, out of the vast sea of stuff that just wasn’t for me in the slightest. 
