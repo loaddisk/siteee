@@ -2,7 +2,7 @@
 title: The year of living without
 date: 2026-12-31
 in: blog
-state: sunset 
+state: evergreen
 is: cracking up fireworks
 description: Making room for my life
 ---
