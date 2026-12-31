@@ -7,6 +7,10 @@ is: cracking up fireworks
 description: Making room for my life
 ---
 
+![[IMG_2961.gif]] 
+
+Happy New Year!!
+
 Another year slips quietly into the ledger of the past. Even now, as I sit typing away at my desk, my eyes drift toward the bingo cards on my wall - 4 grids of fresh ambitions, dreams, obligations and commitments. Yet reflecting on what I wish to build in the coming months has forced a more pressing question: what ought I to strip away?
 
 That thought draws me toward an experiment proposed by Leo Babauta: “The Year of Living Without” (https://zenhabits.net/without/)
