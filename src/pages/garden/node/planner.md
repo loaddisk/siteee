@@ -19,6 +19,9 @@ By far, this cheap Tesco notebook became one of the most important purchases of 
 
 The notebook travelled almost everywhere with me and I used it so frequently that I managed to ruin several bedsheets by falling asleep with an ink pen in hand. Three new bedsheets later, one might have expected me to have learnt my lesson. Apparently not.
 
+![[IMG_2966.png]]
+> A real picture of my undersheets, ink has leaked through
+
 There is truly such a freedom in it and I adore it so much. When paired with Daylio and the bingo, I knew I was onto something huge - I had found resources that worked for me and were tailored to me, out of the vast sea of stuff that just wasn’t for me in the slightest. 
 
 Daylio offered a record of how I was doing, alongside reminders of the goals I had set myself. The bingo introduced what I wanted for myself, a little playfulness and encouraged intention. The notebook, meanwhile, gave me somewhere to examine the reasons behind it all. Together, they gave me a means of paying closer attention to my own life.
