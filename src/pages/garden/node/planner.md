@@ -7,8 +7,6 @@ is: writing up a storm
 description: my love of planners and the importance of writing
 ---
 
-![[IMG_2976.gif]]
-
 Ever since last year, I have had an adoration for planners and notebooks. As much as I love sitting and writing up these blogs with a cup of coffee, my own medium is by far the best. 
 
 Writing on a screen has, in some ways, become synonymous with publishing. Words are arranged, sentences considered and thoughts made presentable - even if this is my personal blog. Subconsciously I also think this is because so much of my working life also revolves around the written word. Whereas, a pen and paper offer something quite different. It just feels like it's allowed to be unfiltered, imperfect and entirely mine.
