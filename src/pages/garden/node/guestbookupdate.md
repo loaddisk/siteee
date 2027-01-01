@@ -5,3 +5,5 @@ in: dev-notes
 description: The guestbook and other small tweaks
 is: coding
 ---
+
+![[IMG_2967.png]]
