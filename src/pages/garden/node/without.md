@@ -1,6 +1,6 @@
 ---
 title: The year of living without
-date: 2026-12-31
+date: 2027-01-01
 in: blog
 state: evergreen
 is: cracking up fireworks
