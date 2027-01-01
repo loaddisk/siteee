@@ -8,7 +8,6 @@ description: Somehow, we get to
 ---
 
 ![[IMG_2997.gif]]
-
 1 in 10^2,685,000.
 
 This is a 1 followed by 2,685,000 zeros.
@@ -62,3 +61,4 @@ And so are the people we love.
 I think that’s enough of a reason to appreciate it all.
 
 We get to.
+![[IMG_2997.gif]]
