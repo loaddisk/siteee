@@ -7,6 +7,8 @@ is: 1 in 10^2,685,000
 description: Somehow, we get to
 ---
 
+![[IMG_2997.gif]]
+
 1 in 10^2,685,000.
 
 This is a 1 followed by 2,685,000 zeros.
