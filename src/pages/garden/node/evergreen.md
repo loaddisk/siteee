@@ -7,6 +7,8 @@ is: blowing out the candles 
 description: thank you 21
 ---
 
+![[IMG_2964.gif]]
+
 It’s my birthday today. Last year when I blew out the candles, I made a wish. A very long wish. My family and friends chuckled at the sight and I blew out the candles. I had become increasingly acquainted with this wish, for I had wished for it on multiple birthdays and many shooting stars. 
 
 I called it the evergreen wish, for when there is a bud, it was the mark of the beginning. And for where there was a beginning was the mark of the evergreen. 
