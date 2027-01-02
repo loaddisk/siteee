@@ -11,7 +11,9 @@ description: “Here is now and now is here”
 
 A phrase I came up with at the age of seven, one that has remained with me throughout my life.
 
-It may seem unusual for a child so young to have conceived such a thought, but I know that these words were my own (and no, it wasn’t through the band: Clannad :P). At the time, I would often use the phrase as a way of remembering the things I wanted to hold on to. I imagined my memories as two separate jars: one for the important, and another for the unimportant (And other times, a blur, the moments where I wasn't present). The latter had a crack in it, through which the less significant memories would gradually slip away, eventually to be forgotten. The moments that existed in the here and now, however, were the ones I would carefully place in the jar I wished to preserve.
+It may seem unusual for a child so young to have conceived such a thought, but I know that these words were my own (and no, it wasn’t through the band: Clannad :P). At the time, I would often use the phrase as a way of remembering the things I wanted to hold on to. 
+
+I imagined my memories as two separate jars: one for the important, and another for the unimportant (And other times, a blur, the moments where I wasn't present). The latter had a crack in it, through which the less significant memories would gradually slip away, eventually to be forgotten. The moments that existed in the here and now, however, were the ones I would carefully place in the jar I wished to preserve.
 
 I cannot recall exactly how I came up with the phrase, nor where the thought originated. What I do know is that, although I had found the words at such a young age, I had yet to understand the depth of what I had stumbled upon and if I did, how I had forgotten.
 
