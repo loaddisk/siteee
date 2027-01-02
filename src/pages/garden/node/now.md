@@ -1,6 +1,6 @@
 ---
 title: Here and now
-date: 2026-01-02
+date: 2027-01-02
 in: blog
 state: sunset 
 is: present
